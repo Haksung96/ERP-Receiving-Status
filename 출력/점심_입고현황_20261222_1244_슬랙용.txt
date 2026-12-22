@@ -1,0 +1,444 @@
+[입고현황] 2026-12-22 12:44 실행 (기준일 2026-12-22)
+조회: 발주일 2026-01-01 ~ 2026-12-22 · 발주담당자 이학성 · 프로젝트 전체 · 중단 건 제외
+요약: 미입고 350행(장기미입고 0) · 부분입고 0 · 확인필요 0 · 새입고 0 · 입고완료 27(목록 생략)
+※ 기준선 저장: 처음 실행이라 입고완료 27행을 이미 처리된 건으로 저장했고 새입고는 알리지 않습니다. 다음 실행부터 달라진 입고를 알립니다.
+검증: 입력행수 378 = 반영 377 + 중단제외 0 + 합계행 1
+
+★ 새입고: 알리지 않음(기준선 저장)
+
+■ 미입고·부분입고·확인필요 350행 (프로젝트번호 > 발주번호)
+  ■ 프로젝트 EHNBG092K-260001 — 발주 4건 · 미입고 51 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612040013
+      · PGB B'd Connector Housing I_(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · PGB B'd Connector Housing II_(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · PGB Con Bottom Guide_(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · PGB Ejector Clamping Bar_(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · PGB Heatsink_(92K)_Rev1 | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · PGB Bottom Cover_92K_Rev1 | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Connector Cover | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · BD Clamp Base | 발주 16 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Press Lever_TB(92K) | 발주 16 / 납품 0 | 납기 2027-01-11 | 미입고
+      · BD Puller PGB_91K | 발주 16 / 납품 0 | 납기 2027-01-11 | 미입고
+      · BD Puller Pin | 발주 32 / 납품 0 | 납기 2027-01-11 | 미입고
+      · PPS Heat Hink(92K) | 발주 100 / 납품 0 | 납기 2027-01-11 | 미입고
+      · PPS Heat Hink Support(92K) | 발주 100 / 납품 0 | 납기 2027-01-11 | 미입고
+    ▸ 발주 PO2612040014
+      · PGB Side Bar_(92k) | 발주 16 / 납품 0 | 납기 2027-01-11 | 미입고
+      · PGB Side Insulator_(92K) | 발주 16 / 납품 0 | 납기 2027-01-11 | 미입고
+    ▸ 발주 PO2612040017
+      · FTB Connector Housing R_(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FTB Connector Housing I_(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT Space_92K | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT FACE FT-PGB_92K | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT FACE Flange (FT-TB_92K_91KModify) _Re | 발주 1 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT Upper Plate_L(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT Upper Plate_R(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT Bottom Plate_L(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT Bottom Plate_R(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Cable Connector Mount_PGB(92K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Cable Connector Mount_Top(92K) | 발주 120 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Cable Connector Mount_Bottom(92K) | 발주 120 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT Align Pin(92K) | 발주 16 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Cable Connector Mount_PGB(92K)_Cutting Version | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT FACE FT-PGB_92K_Cutting | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT Align Pin_TB(92K) | 발주 16 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT Cable Cover_R(92K_Cable) | 발주 24 / 납품 0 | 납기 2027-01-11 | 미입고
+      · FT Cable Cover_L(92K_Cable) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · PPS CON_Spacer | 발주 32 / 납품 0 | 납기 2027-01-11 | 미입고
+    ▸ 발주 PO2612040019
+      · TB Con Bottom Guide_92K_Cable | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · TB SIDE BAR_92K_(Cable) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · TB SIDE BAR_92K_MIR(Cable) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · 92K TB Connector Housing(Cable_Rev3_Rfid) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · TB Bottom Cover(92K_Cable) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Housing Mount PL_92K(Cable) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Housing Mount PL II_92K(Cable) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · PPS CON_Spacer | 발주 32 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Cable Connector Mount_TB III(92K) | 발주 56 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Cable Connector Mount_TB III(92K)_Rev1 | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · U92K-T032-E1S2C0-010 Socket Mount BK_92K(Cable) | 발주 32 / 납품 0 | 납기 2027-01-11 | 미입고
+      · TB Ejector Clamping Bar_92K | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · TB Side Insulator_(91K) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · TB Side Insulator_91K(Cable 하단 검토) | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · Cable Cover(92K_T032-E1S2C0-010) | 발주 64 / 납품 0 | 납기 2027-01-11 | 미입고
+      · RFID BKT | 발주 8 / 납품 0 | 납기 2027-01-11 | 미입고
+      · 92K_TB Stop Planger Bar | 발주 16 / 납품 0 | 납기 2027-01-11 | 미입고
+  ■ 프로젝트 ESKIC091K-260001 — 발주 2건 · 미입고 5 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612210007
+      · Rack Type TB Connector Reinforce | 발주 24 / 납품 0 | 납기 2027-02-15 | 미입고
+      · 91K Thermal Tank(Rack_CHM Type 32P)_Jig | 발주 24 / 납품 0 | 납기 2027-02-15 | 미입고
+      · 91K TB Reinforce Bar Handle | 발주 48 / 납품 0 | 납기 2027-02-15 | 미입고
+    ▸ 발주 PO2612210008
+      · 91K Rack Type TB 보강판 Main Block | 발주 24 / 납품 0 | 납기 2027-02-15 | 미입고
+      · 91K Rack Type TB 보강판 Sub Block | 발주 96 / 납품 0 | 납기 2027-02-15 | 미입고
+  ■ 프로젝트 ESKIC094K-260002 — 발주 1건 · 미입고 0 · 부분입고 0 · 확인필요 0 · 입고완료 3행(생략)
+  ■ 프로젝트 ESKIC094K-260005 — 발주 1건 · 미입고 0 · 부분입고 0 · 확인필요 0 · 입고완료 3행(생략)
+  ■ 프로젝트 ESKIC094K-260007 — 발주 6건 · 미입고 48 · 부분입고 0 · 확인필요 0 · 입고완료 3행(생략)
+    ▸ 발주 PO2611260030
+      · 94KC CPUT VRM Heatsink (L, T) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC CPUT VRM Heatsink (R, T) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC CPUT VRM Heatsink (L, B) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC CPUT VRM Heatsink (R, B) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC CPU PGB Extension Bracket | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CPU PGB Bottom Cover | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · Press Lever_CPU PGB | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CPU BD Clamp Base | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · M.2 Holder_A (200) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Detach Bar | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Detach Block | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Detach Support Bar | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Lever Clamp Shaft | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Lever Clamp | 발주 72 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Lever Shaft Mount | 발주 108 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Lever Shaft | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Guide | 발주 72 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB(PPS) Align Pin | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Cover_A | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Cover_B (200) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Cover_C | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC PPS PGB Bottom Cover | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC BD Clamp Base_Left | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC BD Clamp Base_Right | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · Press Lever_PGB_4ALPG_(92KS)_Left | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · Press Lever_PGB_4ALPG_(92KS)_Right | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · BD Puller Pin | 발주 72 / 납품 0 | 납기 2027-01-07 | 미입고
+      · PPS Heat Sink(93KS) | 발주 128 / 납품 0 | 납기 2027-01-07 | 미입고
+    ▸ 발주 PO2611260033
+      · UNI94KC CON Bottom Guide Rear (CPU PGB) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CPU Con Bottom Guide | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CPU PGB Side Bar | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CPU PGB Side Insulator | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Housing (CPU Front) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Housing (CPU Rear) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · DC-SCM Lock Bracket | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Housing (PPS) (200) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CON Bottom Guide Rear (PPS PGB) (200) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC PPS PGB Front Bar (200) | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC PPS PGB Side Bar | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC PPS PGB Side Insulator | 발주 36 / 납품 0 | 납기 2027-01-07 | 미입고
+    ▸ 발주 PO2611260035
+      · TB Connector Housing(94KC) | 발주 32 / 납품 0 | 납기 2027-01-07 | 미입고
+      · TB Connector Mount Plate(94KC) | 발주 16 / 납품 0 | 납기 2027-01-07 | 미입고
+      · TB Dut Board Mount Bar(94KC_E1S)_Rev1 | 발주 16 / 납품 0 | 납기 2027-01-07 | 미입고
+      · TB Dut Board Support Round Bar(94KC) | 발주 96 / 납품 0 | 납기 2027-01-07 | 미입고
+    ▸ 발주 PO2611260038
+      · TB Connector Housing(94KC) | 발주 16 / 납품 0 | 납기 2027-01-07 | 미입고
+      · TB Connector Mount Plate(94KC) | 발주 8 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC Diag TB Handle | 발주 16 / 납품 0 | 납기 2027-01-07 | 미입고
+    ▸ 발주 PO2611260052
+      · 94KC CPU Bracket | 발주 18 / 납품 0 | 납기 2027-01-07 | 미입고
+  ■ 프로젝트 ESKIC094K-260008 — 발주 12건 · 미입고 82 · 부분입고 0 · 확인필요 0 · 입고완료 1행(생략)
+    ▸ 발주 PO2612140002
+      · 94KC CPUT VRM Heatsink (L, T) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC CPUT VRM Heatsink (R, T) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC CPUT VRM Heatsink (L, B) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC CPUT VRM Heatsink (R, B) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC CPU PGB Extension Bracket | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC CPU PGB Bottom Cover | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · Press Lever_CPU PGB | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC CPU BD Clamp Base | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · M.2 Holder_A (200) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Detach Bar | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Detach Block | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Detach Support Bar | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Lever Clamp Shaft | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Lever Clamp | 발주 8 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Lever Shaft Mount | 발주 12 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Lever Shaft | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Guide | 발주 8 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB(PPS) Align Pin | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB Connector Cover_A | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB Connector Cover_B (200) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB Connector Cover_C | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC PPS PGB Bottom Cover | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC BD Clamp Base_Left | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC BD Clamp Base_Right | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · Press Lever_PGB_4ALPG_(92KS)_Left | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · Press Lever_PGB_4ALPG_(92KS)_Right | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · BD Puller Pin | 발주 8 / 납품 0 | 납기 2027-02-01 | 미입고
+    ▸ 발주 PO2612140003
+      · PPS Heat Sink(93KS) | 발주 32 / 납품 0 | 납기 2027-02-01 | 미입고
+    ▸ 발주 PO2612140004
+      · UNI94KC CON Bottom Guide Rear (CPU PGB) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC CPU Con Bottom Guide | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC CPU PGB Side Bar | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC CPU PGB Side Insulator | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB Connector Housing (CPU Front) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB Connector Housing (CPU Rear) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DC-SCM Lock Bracket | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB Connector Housing (PPS) (200) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC CON Bottom Guide Rear (PPS PGB) (200) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC PPS PGB Front Bar (200) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC PPS PGB Side Bar | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · UNI94KC PPS PGB Side Insulator | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+    ▸ 발주 PO2612140005
+      · 94KC CPU Bracket | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+    ▸ 발주 PO2612140006
+      · FT FACE Flange(94KC_FT-TB)_Rev1 | 발주 7 / 납품 0 | 납기 2027-02-01 | 미입고
+      · FT Bottom Plate(94KC_MCIO) | 발주 7 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PGB_FTB Connector Housing(94KC_MCIO) | 발주 14 / 납품 0 | 납기 2027-02-01 | 미입고
+      · FT FACE Flange(94KC_FT-PGB)_Rev2 | 발주 7 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PGB Align Pin(94KP) | 발주 56 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Lever Clamp Beam Holder | 발주 28 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Lever Clamp Beam | 발주 28 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC PGB MCIO Con Lever Clamp Shaft Holder | 발주 28 / 납품 0 | 납기 2027-02-01 | 미입고
+      · One Cable Contact Unit Block_R | 발주 28 / 납품 0 | 납기 2027-02-01 | 미입고
+      · One Cable Contact Unit Mount Shaft | 발주 14 / 납품 0 | 납기 2027-02-01 | 미입고
+      · One Cable Bracket | 발주 14 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC MCIO Fixing Bracket (Amphenol-38ST-19)x16_Top | 발주 112 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC MCIO Fixing Bracket (Amphenol 38ST-19)x16_Bottom | 발주 112 / 납품 0 | 납기 2027-02-01 | 미입고
+      · FT Upper Plate_R_(94KC_MCIO_One Cable)_Bottom | 발주 14 / 납품 0 | 납기 2027-02-01 | 미입고
+      · FT Upper Plate_R_(94KC_MCIO_One Cable)_Top_Rev1 수정 | 발주 14 / 납품 0 | 납기 2027-02-01 | 미입고
+      · TB_FTB Connector Housing(94KC_MCIO_One Cable) | 발주 7 / 납품 0 | 납기 2027-02-01 | 미입고
+      · TB_FTB Connector Housing(94KC_MCIO_One Cable)_MIR | 발주 7 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC MCIO Fixing Bracket Beam (Amphenol-38ST-19)x16 | 발주 42 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC MCIO Fixing Bracket Beam Block (Amphenol-38ST-19)x16 | 발주 42 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC MCIO Fixing Bracket Holder (Amphenol-38ST-19)x16_Top | 발주 14 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC MCIO Fixing Bracket Holder(Amphenol-38ST-19) x16_Bottom | 발주 14 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC MCIO Fixing Bracket (Amphenol)x8_Bottom | 발주 56 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC MCIO Fixing Bracket (Amphenol)x8_Top | 발주 56 / 납품 0 | 납기 2027-02-01 | 미입고
+      · MCIO BLOCK | 발주 14 / 납품 0 | 납기 2027-02-01 | 미입고
+      · MCIO SHAFT | 발주 14 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 3Cable PCB Sealing Block 3t(94KC) | 발주 56 / 납품 0 | 납기 2027-02-01 | 미입고
+    ▸ 발주 PO2612140007
+      · Silicone foam 45x10x8 | 발주 224 / 납품 0 | 납기 2027-01-06 | 미입고
+      · Silicone foam 55x10x8 | 발주 112 / 납품 0 | 납기 2027-01-06 | 미입고
+    ▸ 발주 PO2612140009
+      · TB Connector Housing(94KC) | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · TB Connector Mount Plate(94KC) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · TB Dut Board Mount Bar(94KC_E1S)_Rev1 | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · TB Dut Board Support Round Bar(94KC) | 발주 12 / 납품 0 | 납기 2027-02-01 | 미입고
+    ▸ 발주 PO2612140010
+      · TB Connector Housing(94KC) | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+      · TB Connector Mount Plate(94KC) | 발주 2 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 94KC Diag TB Handle | 발주 4 / 납품 0 | 납기 2027-02-01 | 미입고
+    ▸ 발주 PO2612140015
+      · 써멀그리즐리 크라이오넛 익스트림 (2g) | 발주 2 / 납품 0 | 납기 2027-01-11 | 미입고
+    ▸ 발주 PO2612140017
+      · 인덱스 플렌저 | 발주 38 / 납품 0 | 납기 2026-12-22 | 미입고
+      · 저두 접시 볼트 | 발주 16 / 납품 0 | 납기 2026-12-22 | 미입고
+      · 널링노브 | 발주 2 / 납품 0 | 납기 2026-12-22 | 미입고
+    ▸ 발주 PO2612140018
+      · Silicone Rubber Heater(94KC_FT) | 발주 14 / 납품 0 | 납기 2027-02-15 | 미입고
+      · Silicone Rubber Heater(94KC_FT) | 발주 32 / 납품 0 | 납기 2027-02-15 | 미입고
+  ■ 프로젝트 ESKIC610H-260005 — 발주 5건 · 미입고 66 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612100001
+      · 4 PP 11 | 발주 408 / 납품 0 | 납기 2027-02-01 | 미입고
+      · HSAP | 발주 136 / 납품 0 | 납기 2027-02-01 | 미입고
+      · ABB | 발주 136 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PGBAB | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PSTFB | 발주 136 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PCPR 1 | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PCPR 2 | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PCPR 3 | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PCPL 1 | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PCPL 2 | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PCPL 3 | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PCPC 1 | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PCPC 2 | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PLSC | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PPSC | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PGB Heat sink1 | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PLCOVER | 발주 68 / 납품 0 | 납기 2027-02-01 | 미입고
+      · PATBKT | 발주 136 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DPSAB | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DSTFB | 발주 170 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DCPR 1 | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · 4 PP 11 | 발주 510 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DCPR 2 | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DCPR 3 | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DCPL 1 | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DCPL 2 | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DCPL 3 | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DCPC 1 | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DCPC 2 | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · D HEAT SINK | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · HSAP | 발주 340 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DCDC MD HEAT SINK | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · LSC | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · LSC 2 | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DLCOVER | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · D HEAT SINK 2 | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · HSAP 2 | 발주 170 / 납품 0 | 납기 2027-02-01 | 미입고
+      · HEAT SINK BRK | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DATBKT | 발주 170 / 납품 0 | 납기 2027-02-01 | 미입고
+      · ABB | 발주 170 / 납품 0 | 납기 2027-02-01 | 미입고
+    ▸ 발주 PO2612100003
+      · ABB | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · 4 PP 11 | 발주 78 / 납품 0 | 납기 2027-01-25 | 미입고
+      · UTILBAB | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · PSTFB | 발주 26 / 납품 0 | 납기 2027-01-25 | 미입고
+      · PCPR 1 | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · UCPR 2 | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · PCPR 3 | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · PCPR 1 | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · UCPL 2 | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · UCPL 3 | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · UCPC 1 | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · UCPC 2 | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · ULSC | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · LSC | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · ULCOVER | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · UIFBCCOBER | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · UATBKT | 발주 26 / 납품 0 | 납기 2027-01-25 | 미입고
+      · ABB 2 | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+      · ABB 3 | 발주 13 / 납품 0 | 납기 2027-01-25 | 미입고
+    ▸ 발주 PO2612100010
+      · PSTFT | 발주 136 / 납품 0 | 납기 2027-02-01 | 미입고
+      · DSTFT | 발주 170 / 납품 0 | 납기 2027-02-01 | 미입고
+      · USTFT | 발주 26 / 납품 0 | 납기 2027-02-01 | 미입고
+    ▸ 발주 PO2612100014
+      · 퀵턴 클램프 | 발주 136 / 납품 0 | 납기 2027-01-22 | 미입고
+      · 퀵턴 클램프 | 발주 170 / 납품 0 | 납기 2027-01-22 | 미입고
+      · 퀵턴 클램프 | 발주 26 / 납품 0 | 납기 2027-01-22 | 미입고
+    ▸ 발주 PO2612100025
+      · BTCOVER | 발주 85 / 납품 0 | 납기 2027-02-01 | 미입고
+  ■ 프로젝트 FHNBG480E-260011 — 발주 1건 · 미입고 0 · 부분입고 0 · 확인필요 0 · 입고완료 1행(생략)
+  ■ 프로젝트 H0610H-B011 — 발주 3건 · 미입고 6 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612040009
+      · PCW-X007 | 발주 4 / 납품 0 | 납기 2027-01-08 | 미입고
+      · PCW-X008 | 발주 2 / 납품 0 | 납기 2027-01-08 | 미입고
+      · PCW-X009 | 발주 6 / 납품 0 | 납기 2027-01-08 | 미입고
+      · PCW-X010 | 발주 1 / 납품 0 | 납기 2027-01-08 | 미입고
+    ▸ 발주 PO2612040010
+      · STIFFENER, P52 | 발주 1 / 납품 0 | 납기 2027-01-08 | 미입고
+    ▸ 발주 PO2612040011
+      · Handle | 발주 2 / 납품 0 | 납기 2027-01-08 | 미입고
+  ■ 프로젝트 H0940A-D004 — 발주 1건 · 미입고 4 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612110001
+      · TB Slide BAR_(↓-0.5mm) 금형 | 발주 1 / 납품 0 | 납기 2027-01-22 | 미입고
+      · TB Slide BAR_(↓-0.5mm) | 발주 70 / 납품 0 | 납기 2027-01-22 | 미입고
+      · TB Slide BAR_(↓-0.3mm) 금형 | 발주 1 / 납품 0 | 납기 2027-01-22 | 미입고
+      · TB Slide BAR_(↓-0.3mm) | 발주 70 / 납품 0 | 납기 2027-01-22 | 미입고
+  ■ 프로젝트 H094KC-D019 — 발주 1건 · 미입고 0 · 부분입고 0 · 확인필요 0 · 입고완료 1행(생략)
+  ■ 프로젝트 H095KP-B001 — 발주 1건 · 미입고 1 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612020002
+      · Multi Trak str 164p to str 164p cable Assembly | 발주 4 / 납품 0 | 납기 2027-02-10 | 미입고
+  ■ 프로젝트 H610HM-S001 — 발주 4건 · 미입고 10 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2611090019
+      · THERMAL PAD | 발주 70 / 납품 0 | 납기 2027-01-22 | 미입고
+      · THERMAL PAD | 발주 87 / 납품 0 | 납기 2027-01-22 | 미입고
+      · THERMAL PAD | 발주 87 / 납품 0 | 납기 2027-01-22 | 미입고
+      · THERMAL PAD | 발주 87 / 납품 0 | 납기 2027-01-22 | 미입고
+    ▸ 발주 PO2612040009
+      · PCW-X007 | 발주 4 / 납품 0 | 납기 2027-01-08 | 미입고
+      · PCW-X008 | 발주 2 / 납품 0 | 납기 2027-01-08 | 미입고
+      · PCW-X009 | 발주 6 / 납품 0 | 납기 2027-01-08 | 미입고
+      · PCW-X010 | 발주 1 / 납품 0 | 납기 2027-01-08 | 미입고
+    ▸ 발주 PO2612040010
+      · STIFFENER, P52 | 발주 1 / 납품 0 | 납기 2027-01-08 | 미입고
+    ▸ 발주 PO2612040011
+      · Handle | 발주 2 / 납품 0 | 납기 2027-01-08 | 미입고
+  ■ 프로젝트 PAPAN940A-260003 — 발주 1건 · 미입고 6 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612030004
+      · FT Face Pt(940A)_Rev1 | 발주 10 / 납품 0 | 납기 2027-01-07 | 미입고
+      · FT Upper Plate_L(940A)_Rev1 | 발주 10 / 납품 0 | 납기 2027-01-07 | 미입고
+      · FT Upper Plate_R(940A)_Rev1 | 발주 10 / 납품 0 | 납기 2027-01-07 | 미입고
+      · FT Lower Plate(940A) | 발주 10 / 납품 0 | 납기 2027-01-07 | 미입고
+      · Ejection Screw Block(940A) | 발주 30 / 납품 0 | 납기 2027-01-07 | 미입고
+      · FT Clamp Ratchet(940A)_Rev1 | 발주 20 / 납품 0 | 납기 2027-01-07 | 미입고
+  ■ 프로젝트 PHNBG940A-260033 — 발주 1건 · 미입고 0 · 부분입고 0 · 확인필요 0 · 입고완료 7행(생략)
+  ■ 프로젝트 PHTWX940A-260023 — 발주 1건 · 미입고 2 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2611240012
+      · TBP Socket Guide(940A)_Rev2 | 발주 160 / 납품 0 | 납기 2027-01-13 | 미입고
+      · Bolt Stopper(940A) | 발주 480 / 납품 0 | 납기 2027-01-13 | 미입고
+  ■ 프로젝트 PHTWX940A-260025 — 발주 1건 · 미입고 2 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2611240012
+      · TBP Socket Guide(940A)_Rev2 | 발주 96 / 납품 0 | 납기 2027-01-13 | 미입고
+      · Bolt Stopper(940A) | 발주 288 / 납품 0 | 납기 2027-01-13 | 미입고
+  ■ 프로젝트 PHTWX940A-260026 — 발주 1건 · 미입고 1 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612090006
+      · 200P FEMALE (TB) CONNECTOR COVER | 발주 500 / 납품 0 | 납기 2027-01-08 | 미입고
+  ■ 프로젝트 PISDT940A-260004 — 발주 1건 · 미입고 1 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612170001
+      · Ejection Screw Block(940A) | 발주 500 / 납품 0 | 납기 2026-12-28 | 미입고
+  ■ 프로젝트 PMIIN0094K-260002 — 발주 1건 · 미입고 4 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612010011
+      · TB Connector Housing(94KC) | 발주 12 / 납품 0 | 납기 2027-01-05 | 미입고
+      · TB Connector Mount Plate(94KC) | 발주 6 / 납품 0 | 납기 2027-01-05 | 미입고
+      · TB Dut Board Mount Bar(94KC_E1S)_Rev1 | 발주 6 / 납품 0 | 납기 2027-01-05 | 미입고
+      · TB Dut Board Support Round Bar(94KC) | 발주 36 / 납품 0 | 납기 2027-01-05 | 미입고
+  ■ 프로젝트 PMIIN0094K-260003 — 발주 2건 · 미입고 3 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612010007
+      · 94KC EDSFF(X4) Socket Plate | 발주 12 / 납품 0 | 납기 2027-01-05 | 미입고
+      · 94KC PGB Align Pin Mount | 발주 12 / 납품 0 | 납기 2027-01-05 | 미입고
+    ▸ 발주 PO2612010008
+      · PGB Align Pin(92K)_All | 발주 48 / 납품 0 | 납기 2027-01-05 | 미입고
+  ■ 프로젝트 PMIIN0094K-260004 — 발주 4건 · 미입고 6 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612080003
+      · TB Connector Housing(94KC) | 발주 2 / 납품 0 | 납기 2026-12-29 | 미입고
+      · TB Connector Mount Plate(94KC) | 발주 1 / 납품 0 | 납기 2026-12-29 | 미입고
+      · 94KC Diag TB Handle | 발주 2 / 납품 0 | 납기 2026-12-29 | 미입고
+    ▸ 발주 PO2612080005
+      · 94KC PGB Align Pin Mount | 발주 12 / 납품 0 | 납기 2026-12-29 | 미입고
+    ▸ 발주 PO2612080006
+      · PGB Align Pin(92K)_All | 발주 48 / 납품 0 | 납기 2026-12-29 | 미입고
+    ▸ 발주 PO2612080008
+      · 94KC(6B) IB Diag Contact Guide ASS'Y | 발주 6 / 납품 0 | 납기 2026-12-29 | 미입고
+  ■ 프로젝트 PMIIN093K-260002 — 발주 3건 · 미입고 9 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612150011
+      · TB 보강판 | 발주 14 / 납품 0 | 납기 2027-01-26 | 미입고
+      · 핸들러 연결 블록 | 발주 84 / 납품 0 | 납기 2027-01-26 | 미입고
+      · TB Pin | 발주 28 / 납품 0 | 납기 2027-01-26 | 미입고
+    ▸ 발주 PO2612150013
+      · 93K Thermal Tank_4FPGA_EDSFF(X4) (Micron향) | 발주 10 / 납품 0 | 납기 2027-01-26 | 미입고
+      · 93K TB Reinforce Bar (EDSFF, X4) | 발주 10 / 납품 0 | 납기 2027-01-26 | 미입고
+      · 93K Handle Extension Bar | 발주 40 / 납품 0 | 납기 2027-01-26 | 미입고
+      · 93K Thermal Tank_4FPGA_U.2 (Micron향) | 발주 4 / 납품 0 | 납기 2027-01-26 | 미입고
+      · 93K TB Reinforce Bar (U.2) | 발주 4 / 납품 0 | 납기 2027-01-26 | 미입고
+    ▸ 발주 PO2612150014
+      · Handle | 발주 28 / 납품 0 | 납기 2027-01-27 | 미입고
+  ■ 프로젝트 PSCHFN201-260007 — 발주 1건 · 미입고 0 · 부분입고 0 · 확인필요 0 · 입고완료 1행(생략)
+  ■ 프로젝트 PSKIC5900-260021 — 발주 1건 · 미입고 0 · 부분입고 0 · 확인필요 0 · 입고완료 3행(생략)
+  ■ 프로젝트 PSKIC5900-260023 — 발주 1건 · 미입고 1 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612160002
+      · 9G Module DSA Ver1 | 발주 5 / 납품 0 | 납기 2026-12-24 | 미입고
+  ■ 프로젝트 W01000004-2600 — 발주 1건 · 미입고 0 · 부분입고 0 · 확인필요 0 · 입고완료 2행(생략)
+  ■ 프로젝트 W0120094K-2611 — 발주 4건 · 미입고 41 · 부분입고 0 · 확인필요 0 · 입고완료 2행(생략)
+    ▸ 발주 PO2611260040
+      · 94KC CPUT VRM Heatsink (L, T) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC CPUT VRM Heatsink (R, T) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC CPUT VRM Heatsink (L, B) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC CPUT VRM Heatsink (R, B) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC CPU PGB Extension Bracket | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CPU PGB Bottom Cover | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · Press Lever_CPU PGB | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CPU BD Clamp Base | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · M.2 Holder_A (200) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Detach Bar | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Detach Block | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Detach Support Bar | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Lever Clamp Shaft | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Lever Clamp | 발주 8 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Lever Shaft Mount | 발주 12 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Lever Shaft | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB MCIO Con Guide | 발주 8 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB(PPS) Align Pin | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Cover_A | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Cover_B (200) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Cover_C | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC PPS PGB Bottom Cover | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC BD Clamp Base_Left | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC BD Clamp Base_Right | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · Press Lever_PGB_4ALPG_(92KS)_Left | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · Press Lever_PGB_4ALPG_(92KS)_Right | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · BD Puller Pin | 발주 8 / 납품 0 | 납기 2027-01-07 | 미입고
+      · PPS Heat Sink(93KS) | 발주 16 / 납품 0 | 납기 2027-01-07 | 미입고
+    ▸ 발주 PO2611260044
+      · UNI94KC CON Bottom Guide Rear (CPU PGB) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CPU Con Bottom Guide | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CPU PGB Side Bar | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CPU PGB Side Insulator | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Housing (CPU Front) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Housing (CPU Rear) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · DC-SCM Lock Bracket | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · 94KC PGB Connector Housing (PPS) (200) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC CON Bottom Guide Rear (PPS PGB) (200) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC PPS PGB Front Bar (200) | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC PPS PGB Side Bar | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+      · UNI94KC PPS PGB Side Insulator | 발주 4 / 납품 0 | 납기 2027-01-07 | 미입고
+    ▸ 발주 PO2611260053
+      · 94KC CPU Bracket | 발주 2 / 납품 0 | 납기 2027-01-07 | 미입고
+  ■ 프로젝트 W0120610H-2611 — 발주 1건 · 미입고 1 · 부분입고 0 · 확인필요 0 · 입고완료 0행(생략)
+    ▸ 발주 PO2612100022
+      · 단프라박스(도전성) | 발주 30 / 납품 0 | 납기 2026-12-30 | 미입고

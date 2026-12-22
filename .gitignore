@@ -1,0 +1,25 @@
+# secret: anyone with this URL can start a Slack post
+webhook_url.txt
+state/
+input/
+출력/
+__pycache__/
+
+# Owner approved uploading business data (re-include the folders ignored above)
+!state/
+!input/
+!출력/
+
+# Common exclusions
+.venv/
+venv/
+node_modules/
+*.pyc
+~$*
+Thumbs.db
+*.zip
+*.7z
+*.rar
+.env*
+*.pem
+*.key

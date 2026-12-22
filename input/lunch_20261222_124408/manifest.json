@@ -1,0 +1,14 @@
+﻿{
+    "emp":  "이학성",
+    "from":  "2026-01-01",
+    "to":  "2026-12-22",
+    "projects":  [
+
+                 ],
+    "items":  [
+                  {
+                      "project":  null,
+                      "xlsx":  "C:\\Users\\hslee\\Desktop\\Ai work folder\\erp 입고현황\\input\\lunch_20261222_124408\\01\\Excel_20261222124425.xlsx"
+                  }
+              ]
+}

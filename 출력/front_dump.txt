@@ -1,0 +1,30 @@
+﻿=== front dump 2026-12-22 11:48:31 ===
+foreground: hwnd=68326 proc=chrome class=Chrome_WidgetWin_1 title='메일 - UniNet - Chrome' rect=-8,-8,1928,1040
+called from: <ScriptBlock>:297 <- Invoke-FrontCheck:292 <- Assert-KsysFront:297 <- Set-KsysForeground:385
+--- visible top-level windows, topmost first (K-System process: Angkor.Ylw.Main.MainWin45)
+  hwnd=987010 proc=explorer class=ThumbnailDeviceHelperWnd title='' rect=0,0,1,1
+  hwnd=264774 proc=explorer class=ThumbnailDeviceHelperWnd title='' rect=0,0,1,1
+  hwnd=65864 proc=explorer class=Shell_TrayWnd title='' rect=0,1032,1920,1080
+  hwnd=65904 proc=explorer class=Shell_SecondaryTrayWnd title='' rect=1920,1032,3840,1080
+  hwnd=68326 proc=chrome class=Chrome_WidgetWin_1 title='메일 - UniNet - Chrome' rect=-8,-8,1928,1040
+* hwnd=723880 proc=Angkor.Ylw.Main.MainWin45 class=HwndWrapper[Angkor.Ylw.Main.MainWin45.exe;;70ea1160-2060-4637-b9d9-aa40983cbdeb] title='(주)유니테스트' rect=1920,0,3840,1031
+  hwnd=68028 proc=EXCEL class=XLMAIN title='기구물진행현황 - Excel' rect=1912,-8,3848,1040
+  hwnd=67514 proc=UniNetMessenger class=Chrome_WidgetWin_0 title='UniNetMessenger' rect=432,161,1488,871
+  hwnd=1051470 proc=EXCEL class=XLMAIN title='PCB 현황배포 - 261217 - Excel' rect=-8,-8,1928,1040
+  hwnd=527590 proc=explorer class=CabinetWClass title='650A - 파일 탐색기' rect=828,194,1835,864
+  hwnd=134446 proc=EXCEL class=XLMAIN title='2027년 Tester 매출 forecast_수량 및 장납자재 준비현황_20261217 - Excel' rect=-32000,-32000,-31840,-31972
+  hwnd=3346134 proc=EXCEL class=XLMAIN title='UNI650A_PGB_Board(U650A_PGB_100_100)_BOM_R4_20261211 - Excel' rect=1912,-8,3848,1040
+  hwnd=2622936 proc=PickleWindows class=WinUIDesktopWin32WindowClass title='피클' rect=-32000,-32000,-31840,-31972
+  hwnd=1510398 proc=OfficeHardVEX class=OfficeHard VEX title='OFFICEHARD VEX' rect=2140,87,3484,957
+  hwnd=67834 proc=Slack class=Chrome_WidgetWin_1 title='erp입고체크(채널) - Unitest - Slack' rect=1940,57,3156,865
+  hwnd=134118 proc=explorer class=CabinetWClass title='261215 - 파일 탐색기' rect=-32000,-32000,-31840,-31972
+  hwnd=196870 proc=SystemSettings class=Windows.UI.Core.CoreWindow title='설정' rect=0,1,1200,933
+  hwnd=265082 proc=ApplicationFrameHost class=ApplicationFrameWindow title='설정' rect=80,64,1296,1005
+  hwnd=394768 proc=MWPGEMonitor class=#32770 title='MWPGEMonitor for JSOF' rect=960,516,960,516
+  hwnd=132686 proc=TextInputHost class=Windows.UI.Core.CoreWindow title='Windows 입력 환경' rect=0,0,1920,1080
+  hwnd=66060 proc=explorer class=EdgeUiInputTopWndClass title='' rect=1935,0,3840,4
+  hwnd=66042 proc=explorer class=EdgeUiInputTopWndClass title='' rect=15,0,1920,4
+  hwnd=1051606 proc=EXCEL class=XLMAIN title='기구,커넥터 담당 업체 연락처 - Excel' rect=-32000,-32000,-31840,-31972
+  hwnd=67544 proc=KakaoTalk class=EVA_Window_Dblclk title='카카오톡' rect=-32000,-32000,-31840,-31972
+  hwnd=593714 proc=Orca class=Chrome_WidgetWin_1 title='Orca' rect=-32000,-32000,-31840,-31972
+  hwnd=65928 proc=explorer class=Progman title='Program Manager' rect=0,0,3840,1080

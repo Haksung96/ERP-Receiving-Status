@@ -1,0 +1,2 @@
+﻿# Slack 게시 대상 채널 ref (run_lunch -Post가 읽음). 첫 번째 주석 아닌 줄만 사용합니다.
+slack:T0CVA2SERRN:C0CU9EW4VK5

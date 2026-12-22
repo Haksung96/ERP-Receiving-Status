@@ -1,0 +1,1117 @@
+﻿=== export dump 2026-12-22 12:44:23 ===
+그리드 영역: 328,380 1576x565
+지금 열려 있는 엑셀 통합문서 1개(이름만 기록, 건드리지 않음)
+[내보내기] 모서리 셀 클릭 (348, 392) - 전체 행 선택
+  행 선택 확인: 데이터 행 화면이 바뀜(선택된 것으로 봄)
+[내보내기] 데이터 셀 우클릭 (568, 440)
+  새 창: proc=Angkor.Ylw.Main.MainWin45 class=WindowsForms10.Window.20808.app.0.3717766_r7_ad1 title='' rect=568,440,734,764
+  새 창: proc=Angkor.Ylw.Main.MainWin45 class=SysShadow title='' rect=568,440,739,769
+  팝업 종류: 긴(데이터 셀 우클릭) 메뉴 (324px)
+  메뉴 항목 클릭 (648, 705) [Popup-하단기준]
+[내보내기] 방법 'Popup-하단기준' 성공: 새 창 Excel 'Excel_20261222124425 - Excel' (XLMAIN)
+팝업 메뉴: proc=Angkor.Ylw.Main.MainWin45 class=WindowsForms10.Window.20808.app.0.3717766_r7_ad1 title='' rect=568,440,734,764 (166x324)
+후속 창(Excel): proc=EXCEL class=XLMAIN title='Excel_20261222124425 - Excel' rect=1912,-8,3848,1040 (1936x1048)
+    ControlType.Pane id='' name='상태 표시줄' class='MsoCommandBar' rect=1920,1010,1920,22
+    ControlType.Pane id='' name='상태 표시줄' class='MsoWorkPane' rect=1920,1010,1920,22
+    ControlType.StatusBar id='' name='상태 표시줄' class='NetUInetpane' rect=1920,1010,1920,22
+    ControlType.Button id='' name='셀 모드 준비' class='NetUISimpleButton' rect=1920,1010,40,22
+    ControlType.Button id='' name='Scroll Lock 설정' class='NetUISimpleButton' rect=1963,1010,75,22
+    ControlType.Button id='' name='기본' class='NetUIStickyButton' rect=3550,1010,38,22
+    ControlType.Button id='' name='페이지 레이아웃' class='NetUIStickyButton' rect=3588,1010,38,22
+    ControlType.Button id='' name='페이지 나누기 미리 보기' class='NetUIStickyButton' rect=3626,1010,38,22
+    ControlType.Button id='' name='축소' class='NetUIRepeatButton' rect=3665,1010,14,22
+    ControlType.Slider id='' name='확대/축소' class='NetUISlider' rect=3679,1010,100,22
+    ControlType.Button id='' name='축소' class='NetUIRepeatButton' rect=3679,1010,48,22
+    ControlType.Thumb id='' name='위치' class='NetUIThumb' rect=3727,1015,5,11
+    ControlType.Button id='' name='확대' class='NetUIRepeatButton' rect=3732,1010,47,22
+    ControlType.Button id='' name='확대' class='NetUIRepeatButton' rect=3779,1010,14,22
+    ControlType.Button id='' name='확대/축소 100%' class='NetUISimpleButton' rect=3793,1010,47,22
+    ControlType.Pane id='' name='Ribbon' class='MsoCommandBar' rect=1920,0,1920,158
+    ControlType.Pane id='' name='Ribbon' class='MsoWorkPane' rect=1920,0,1920,158
+    ControlType.Pane id='' name='Ribbon' class='NetUInetpane' rect=1920,0,1920,158
+    ControlType.ToolBar id='' name='빠른 실행 도구 모음' class='NetUIElement' rect=1935,0,214,34
+    ControlType.Button id='' name='저장' class='NetUIRibbonButton' rect=1935,2,28,29
+    ControlType.SplitButton id='' name='실행 취소' class='NetUISplitButtonAnchor' rect=1964,2,34,30
+    ControlType.Button id='' name='실행 취소' class='NetUIRibbonButton' rect=1964,2,25,30
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=1989,2,9,30
+    ControlType.SplitButton id='' name='다시 실행' class='NetUISplitButtonAnchor' rect=1999,2,34,30
+    ControlType.Button id='' name='다시 실행' class='NetUIRibbonButton' rect=1999,2,25,30
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=2024,2,9,30
+    ControlType.Button id='' name='시트 행 삽입' class='NetUIRibbonButton' rect=2034,2,28,29
+    ControlType.Button id='' name='셀 삽입...' class='NetUIRibbonButton' rect=2063,2,28,29
+    ControlType.Button id='' name='시트 열 삽입' class='NetUIRibbonButton' rect=2092,2,28,29
+    ControlType.MenuItem id='' name='도구 모음 사용자 지정' class='NetUIAnchor' rect=2121,0,28,34
+    ControlType.TitleBar id='' name='‪Excel_20261222124425‬  -  Excel' class='NetUIOfficeCaption' rect=2149,0,1439,34
+    ControlType.Button id='' name='로그인' class='NetUISimpleButton' rect=3588,6,58,19
+    ControlType.MenuItem id='' name='리본 메뉴 표시 옵션' class='NetUIAnchor' rect=3656,0,46,31
+    ControlType.Button id='' name='최소화' class='NetUIAppFrameHelper' rect=3702,0,46,31
+    ControlType.Button id='' name='이전 크기로 복원' class='NetUIAppFrameHelper' rect=3748,0,46,31
+    ControlType.Button id='' name='닫기' class='NetUIAppFrameHelper' rect=3794,0,46,31
+    ControlType.Button id='FileTabButton' name='파일 탭' class='NetUIRibbonTab' rect=1920,34,59,29
+    ControlType.Tab id='' name='리본 메뉴 탭' class='NetUIPanViewer' rect=1980,34,1860,30
+    ControlType.TabItem id='' name='홈' class='NetUIRibbonTab' rect=1980,34,38,30
+    ControlType.TabItem id='' name='삽입' class='NetUIRibbonTab' rect=2019,34,50,30
+    ControlType.TabItem id='' name='페이지 레이아웃' class='NetUIRibbonTab' rect=2070,34,114,30
+    ControlType.TabItem id='' name='수식' class='NetUIRibbonTab' rect=2185,34,50,30
+    ControlType.TabItem id='' name='데이터' class='NetUIRibbonTab' rect=2236,34,62,30
+    ControlType.TabItem id='' name='검토' class='NetUIRibbonTab' rect=2299,34,50,30
+    ControlType.TabItem id='' name='보기' class='NetUIRibbonTab' rect=2350,34,50,30
+    ControlType.TabItem id='' name='도움말' class='NetUIRibbonTab' rect=2401,34,62,30
+    ControlType.MenuItem id='TellMeControlAnchor' name='입력하여 검색하고 위쪽 및 아래쪽 화살표 키를 사용하여 탐색' class='NetUISearchBoxAnchor' rect=2472,34,302,29
+    ControlType.Edit id='TellMeTextBoxAutomationId' name='' class='NetUISearchBoxTextbox' rect=2494,41,280,17
+    ControlType.Button id='' name='공유' class='NetUIStickyButton' rect=3766,34,74,30
+    ControlType.Text id='' name='공유' class='NetUILabel' rect=3792,37,26,19
+    ControlType.Pane id='' name='아래쪽 리본 메뉴' class='NetUIPanViewer' rect=1920,64,1891,94
+    ControlType.Group id='' name='홈' class='NetUIOrderedGroup' rect=1920,64,1891,94
+    ControlType.Group id='' name='클립보드' class='NetUIChunk' rect=1920,65,143,92
+    ControlType.SplitButton id='' name='붙여넣기' class='NetUISplitButtonAnchor' rect=1924,67,53,69
+    ControlType.Button id='' name='붙여넣기' class='NetUIRibbonButton' rect=1924,67,53,37
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=1924,104,53,32
+    ControlType.Button id='' name='잘라내기' class='NetUIRibbonButton' rect=1977,67,77,23
+    ControlType.SplitButton id='' name='복사' class='NetUISplitButtonAnchor' rect=1977,90,66,23
+    ControlType.Button id='' name='복사' class='NetUIRibbonButton' rect=1977,90,53,23
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=2030,90,13,23
+    ControlType.Button id='' name='서식 복사' class='NetUIRibbonButton' rect=1977,113,81,23
+    ControlType.Button id='' name='Office 클립보드...' class='NetUISimpleButton' rect=2047,139,16,18
+    ControlType.Group id='' name='글꼴' class='NetUIChunk' rect=2063,65,250,92
+    ControlType.ComboBox id='' name='글꼴' class='NetUIComboboxAnchor' rect=2067,75,157,23
+    ControlType.Edit id='' name='글꼴' class='NetUITextbox' rect=2068,77,142,19
+    ControlType.Button id='' name='열기' class='NetUIStickyButton' rect=2210,76,13,21
+    ControlType.ComboBox id='' name='글꼴 크기' class='NetUIComboboxAnchor' rect=2224,75,40,23
+    ControlType.Edit id='' name='글꼴 크기' class='NetUITextbox' rect=2225,77,25,19
+    ControlType.Button id='' name='열기' class='NetUIStickyButton' rect=2250,76,13,21
+    ControlType.Button id='' name='글꼴 크기 크게' class='NetUIRibbonButton' rect=2264,75,22,23
+    ControlType.Button id='' name='글꼴 크기 작게' class='NetUIRibbonButton' rect=2286,75,22,23
+    ControlType.Button id='' name='굵게' class='NetUIRibbonButton' rect=2067,106,22,23
+    ControlType.Button id='' name='기울임꼴' class='NetUIRibbonButton' rect=2089,106,22,23
+    ControlType.SplitButton id='' name='밑줄' class='NetUISplitButtonAnchor' rect=2111,106,34,23
+    ControlType.Button id='' name='밑줄' class='NetUIRibbonButton' rect=2111,106,22,23
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=2133,106,12,23
+    ControlType.SplitButton id='' name='테두리' class='NetUISplitButtonAnchor' rect=2154,106,34,23
+    ControlType.Button id='' name='아래쪽 테두리' class='NetUIRibbonButton' rect=2154,106,22,23
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=2176,106,12,23
+    ControlType.SplitButton id='' name='채우기 색' class='NetUISplitButtonAnchor' rect=2197,106,34,23
+    ControlType.Button id='' name='채우기 색 RGB(255, 255, 255)' class='NetUIRibbonButton' rect=2197,106,22,23
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=2219,106,12,23
+    ControlType.SplitButton id='' name='글꼴 색' class='NetUISplitButtonAnchor' rect=2231,106,34,23
+    ControlType.Button id='' name='글꼴 색 RGB(255, 0, 0)' class='NetUIRibbonButton' rect=2231,106,22,23
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=2253,106,12,23
+    ControlType.SplitButton id='' name='윗주 필드 표시' class='NetUISplitButtonAnchor' rect=2274,106,34,23
+    ControlType.Button id='' name='윗주 필드 표시' class='NetUIRibbonButton' rect=2274,106,22,23
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=2296,106,12,23
+    ControlType.Button id='' name='셀 서식 글꼴' class='NetUISimpleButton' rect=2297,139,16,18
+    ControlType.Group id='' name='맞춤' class='NetUIChunk' rect=2313,65,295,92
+    ControlType.Button id='' name='위쪽 맞춤' class='NetUIRibbonButton' rect=2317,75,22,23
+    ControlType.Button id='' name='가운데 맞춤' class='NetUIRibbonButton' rect=2339,75,22,23
+    ControlType.Button id='' name='아래쪽 맞춤' class='NetUIRibbonButton' rect=2361,75,22,23
+    ControlType.MenuItem id='' name='방향' class='NetUIAnchor' rect=2392,75,33,23
+    ControlType.Button id='' name='왼쪽 맞춤' class='NetUIRibbonButton' rect=2317,106,22,23
+    ControlType.Button id='' name='가운데 맞춤' class='NetUIRibbonButton' rect=2339,106,22,23
+    ControlType.Button id='' name='오른쪽 맞춤' class='NetUIRibbonButton' rect=2361,106,22,23
+    ControlType.Button id='' name='내어쓰기' class='NetUIRibbonButton' rect=2392,106,22,23
+    ControlType.Button id='' name='들여쓰기' class='NetUIRibbonButton' rect=2414,106,22,23
+    ControlType.Button id='' name='텍스트 줄 바꿈' class='NetUIRibbonButton' rect=2445,75,109,23
+    ControlType.SplitButton id='' name='병합하고 가운데 맞춤' class='NetUISplitButtonAnchor' rect=2445,106,158,23
+    ControlType.Button id='' name='병합하고 가운데 맞춤' class='NetUIRibbonButton' rect=2445,106,145,23
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=2590,106,13,23
+    ControlType.Button id='' name='셀 서식 맞춤' class='NetUISimpleButton' rect=2592,139,16,18
+    ControlType.Group id='' name='표시 형식' class='NetUIChunk' rect=2608,65,140,92
+    ControlType.ComboBox id='' name='표시 형식' class='NetUIComboboxAnchor' rect=2612,75,131,23
+    ControlType.Edit id='' name='표시 형식' class='NetUITextbox' rect=2613,77,116,19
+    ControlType.Button id='' name='열기' class='NetUIStickyButton' rect=2729,76,13,21
+    ControlType.SplitButton id='' name='회계 표시 형식' class='NetUISplitButtonAnchor' rect=2612,106,34,23
+    ControlType.Button id='' name='회계 표시 형식' class='NetUIRibbonButton' rect=2612,106,22,23
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=2634,106,12,23
+    ControlType.Button id='' name='백분율 스타일' class='NetUIRibbonButton' rect=2646,106,22,23
+    ControlType.Button id='' name='쉼표 스타일' class='NetUIRibbonButton' rect=2668,106,22,23
+    ControlType.Button id='' name='자릿수 늘림' class='NetUIRibbonButton' rect=2699,106,22,23
+    ControlType.Button id='' name='자릿수 줄임' class='NetUIRibbonButton' rect=2721,106,22,23
+    ControlType.Button id='' name='셀 서식 표시 형식' class='NetUISimpleButton' rect=2732,139,16,18
+    ControlType.Group id='' name='스타일' class='NetUIChunk' rect=2748,65,644,92
+    ControlType.MenuItem id='' name='조건부 서식' class='NetUIAnchor' rect=2752,67,42,69
+    ControlType.MenuItem id='' name='표 서식' class='NetUIAnchor' rect=2794,67,42,69
+    ControlType.Group id='' name='셀 스타일' class='NetUIElement' rect=2836,67,551,65
+    ControlType.Pane id='' name='셀 스타일' class='NetUIScrollViewer' rect=2837,73,532,56
+    ControlType.DataGrid id='' name='셀 스타일' class='NetUIGalleryButtonGroup' rect=2838,73,530,280
+    ControlType.ListItem id='' name='표준' class='NetUIGalleryButton' rect=2838,73,106,28
+    ControlType.ListItem id='' name='나쁨' class='NetUIGalleryButton' rect=2944,73,106,28
+    ControlType.ListItem id='' name='보통' class='NetUIGalleryButton' rect=3050,73,106,28
+    ControlType.ListItem id='' name='좋음' class='NetUIGalleryButton' rect=3156,73,106,28
+    ControlType.ListItem id='' name='경고문' class='NetUIGalleryButton' rect=3262,73,106,28
+    ControlType.ListItem id='' name='계산' class='NetUIGalleryButton' rect=2838,101,106,28
+    ControlType.ListItem id='' name='메모' class='NetUIGalleryButton' rect=2944,101,106,28
+    ControlType.ListItem id='' name='설명 텍스트' class='NetUIGalleryButton' rect=3050,101,106,28
+    ControlType.ListItem id='' name='셀 확인' class='NetUIGalleryButton' rect=3156,101,106,28
+    ControlType.ListItem id='' name='연결된 셀' class='NetUIGalleryButton' rect=3262,101,106,28
+    ControlType.ListItem id='' name='입력' class='NetUIGalleryButton' rect=2838,129,106,28
+    ControlType.ListItem id='' name='출력' class='NetUIGalleryButton' rect=2944,129,106,28
+    ControlType.ListItem id='' name='요약' class='NetUIGalleryButton' rect=3050,129,106,28
+    ControlType.ListItem id='' name='제목' class='NetUIGalleryButton' rect=3156,129,106,28
+    ControlType.ListItem id='' name='제목 1' class='NetUIGalleryButton' rect=3262,129,106,28
+    ControlType.ListItem id='' name='제목 2' class='NetUIGalleryButton' rect=2838,157,106,28
+    ControlType.ListItem id='' name='제목 3' class='NetUIGalleryButton' rect=2944,157,106,28
+    ControlType.ListItem id='' name='제목 4' class='NetUIGalleryButton' rect=3050,157,106,28
+    ControlType.ListItem id='' name='연한 파랑, 20% - 강조색1' class='NetUIGalleryButton' rect=3156,157,106,28
+    ControlType.ListItem id='' name='연한 주황, 20% - 강조색2' class='NetUIGalleryButton' rect=3262,157,106,28
+    ControlType.ListItem id='' name='밝은 회색, 20% - 강조색3' class='NetUIGalleryButton' rect=2838,185,106,28
+    ControlType.ListItem id='' name='연한 노랑, 20% - 강조색4' class='NetUIGalleryButton' rect=2944,185,106,28
+    ControlType.ListItem id='' name='연한 파랑, 20% - 강조색5' class='NetUIGalleryButton' rect=3050,185,106,28
+    ControlType.ListItem id='' name='연한 녹색, 20% - 강조색6' class='NetUIGalleryButton' rect=3156,185,106,28
+    ControlType.ListItem id='' name='연한 파랑, 40% - 강조색1' class='NetUIGalleryButton' rect=3262,185,106,28
+    ControlType.ListItem id='' name='연한 주황, 40% - 강조색2' class='NetUIGalleryButton' rect=2838,213,106,28
+    ControlType.ListItem id='' name='밝은 회색, 40% - 강조색3' class='NetUIGalleryButton' rect=2944,213,106,28
+    ControlType.ListItem id='' name='연한 노랑, 40% - 강조색4' class='NetUIGalleryButton' rect=3050,213,106,28
+    ControlType.ListItem id='' name='연한 파랑, 40% - 강조색5' class='NetUIGalleryButton' rect=3156,213,106,28
+    ControlType.ListItem id='' name='연한 녹색, 40% - 강조색6' class='NetUIGalleryButton' rect=3262,213,106,28
+    ControlType.ListItem id='' name='연한 파랑, 60% - 강조색1' class='NetUIGalleryButton' rect=2838,241,106,28
+    ControlType.ListItem id='' name='연한 주황, 60% - 강조색2' class='NetUIGalleryButton' rect=2944,241,106,28
+    ControlType.ListItem id='' name='밝은 회색, 60% - 강조색3' class='NetUIGalleryButton' rect=3050,241,106,28
+    ControlType.ListItem id='' name='연한 노랑, 60% - 강조색4' class='NetUIGalleryButton' rect=3156,241,106,28
+    ControlType.ListItem id='' name='연한 파랑, 60% - 강조색5' class='NetUIGalleryButton' rect=3262,241,106,28
+    ControlType.ListItem id='' name='연한 녹색, 60% - 강조색6' class='NetUIGalleryButton' rect=2838,269,106,28
+    ControlType.ListItem id='' name='파랑, 강조색1' class='NetUIGalleryButton' rect=2944,269,106,28
+    ControlType.ListItem id='' name='주황, 강조색2' class='NetUIGalleryButton' rect=3050,269,106,28
+    ControlType.ListItem id='' name='회색, 강조색3' class='NetUIGalleryButton' rect=3156,269,106,28
+    ControlType.ListItem id='' name='황금색, 강조색4' class='NetUIGalleryButton' rect=3262,269,106,28
+    ControlType.ListItem id='' name='파랑, 강조색5' class='NetUIGalleryButton' rect=2838,297,106,28
+    ControlType.ListItem id='' name='녹색, 강조색6' class='NetUIGalleryButton' rect=2944,297,106,28
+    ControlType.ListItem id='' name='백분율' class='NetUIGalleryButton' rect=3050,297,106,28
+    ControlType.ListItem id='' name='쉼표' class='NetUIGalleryButton' rect=3156,297,106,28
+    ControlType.ListItem id='' name='쉼표 [0]' class='NetUIGalleryButton' rect=3262,297,106,28
+    ControlType.ListItem id='' name='통화' class='NetUIGalleryButton' rect=2838,325,106,28
+    ControlType.ListItem id='' name='통화 [0]' class='NetUIGalleryButton' rect=2944,325,106,28
+    ControlType.Button id='' name='행 위로' class='NetUIRepeatButton' rect=3369,70,15,21
+    ControlType.Button id='' name='행 아래로' class='NetUIRepeatButton' rect=3369,91,15,19
+    ControlType.Button id='' name='셀 스타일' class='NetUISimpleButton' rect=3369,110,15,22
+    ControlType.Group id='' name='셀' class='NetUIChunk' rect=3392,65,135,92
+    ControlType.SplitButton id='' name='삽입' class='NetUISplitButtonAnchor' rect=3396,67,42,69
+    ControlType.Button id='' name='셀 삽입' class='NetUIRibbonButton' rect=3396,67,42,37
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=3396,104,42,32
+    ControlType.SplitButton id='' name='삭제' class='NetUISplitButtonAnchor' rect=3438,67,42,69
+    ControlType.Button id='' name='셀 삭제...' class='NetUIRibbonButton' rect=3438,67,42,37
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=3438,104,42,32
+    ControlType.MenuItem id='' name='서식' class='NetUIAnchor' rect=3480,67,42,69
+    ControlType.Group id='' name='편집' class='NetUIChunk' rect=3527,65,193,92
+    ControlType.SplitButton id='' name='자동 합계' class='NetUISplitButtonAnchor' rect=3531,67,94,23
+    ControlType.Button id='' name='합계' class='NetUIRibbonButton' rect=3531,67,81,23
+    ControlType.MenuItem id='' name='추가 옵션' class='NetUIRibbonButton' rect=3612,67,13,23
+    ControlType.MenuItem id='' name='채우기' class='NetUIAnchor' rect=3531,90,74,23
+    ControlType.MenuItem id='' name='지우기' class='NetUIAnchor' rect=3531,113,74,23
+    ControlType.MenuItem id='' name='정렬 및 필터' class='NetUIAnchor' rect=3625,67,45,69
+    ControlType.MenuItem id='' name='찾기 및 선택' class='NetUIAnchor' rect=3670,67,45,69
+    ControlType.Button id='' name='리본 메뉴 축소' class='NetUIStickyButton' rect=3811,140,29,17
+    ControlType.Edit id='FormulaBar' name='수식 입력줄' class='' rect=2170,158,1670,48
+    ControlType.Pane id='13' name='' class='ComboBox' rect=1926,169,100,26
+    ControlType.Pane id='1001' name='' class='Edit' rect=1929,172,77,20
+    ControlType.Pane id='1' name='세로' class='NUIScrollbar' rect=3821,206,17,779
+    ControlType.Button id='' name='이전 줄' class='NetUIRepeatButton' rect=3821,206,17,17
+    ControlType.Button id='' name='페이지 위로' class='NetUIRepeatButton' rect=Empty
+    ControlType.Thumb id='' name='위치' class='NetUIThumb' rect=3821,223,17,78
+    ControlType.Button id='' name='페이지 아래로' class='NetUIRepeatButton' rect=3821,301,17,667
+    ControlType.Button id='' name='다음 줄' class='NetUIRepeatButton' rect=3821,968,17,17
+    ControlType.Pane id='3' name='가로' class='NUIScrollbar' rect=3087,988,734,16
+    ControlType.Button id='' name='열 왼쪽으로' class='NetUIRepeatButton' rect=3087,988,17,17
+    ControlType.Button id='' name='페이지 왼쪽으로' class='NetUIRepeatButton' rect=Empty
+    ControlType.Thumb id='' name='위치' class='NetUIThumb' rect=3104,988,214,17
+    ControlType.Button id='' name='페이지 오른쪽으로' class='NetUIRepeatButton' rect=3318,988,486,17
+    ControlType.Button id='' name='열 오른쪽으로' class='NetUIRepeatButton' rect=3804,988,17,17
+    ControlType.Pane id='7' name='' class='XLCTL' rect=3059,983,28,27
+    ControlType.Tab id='Excel_20261222124425.xlsx' name='Excel_20261222124425' class='ExcelGrid' rect=1920,206,1920,804
+    ControlType.Button id='SheetTab' name='시트 탭 왼쪽으로 스크롤' class='' rect=1936,982,28,28
+    ControlType.Button id='SheetTab' name='시트 탭 오른쪽으로 스크롤' class='' rect=1964,982,28,28
+    ControlType.Button id='SheetTab' name='시트 탭 시트 추가' class='' rect=2114,982,28,28
+    ControlType.TabItem id='Sheet1' name='시트 Sheet1' class='' rect=1920,206,1920,776
+    ControlType.DataGrid id='Grid' name='눈금' class='' rect=1920,206,1898,776
+    ControlType.HeaderItem id='' name='모두 선택' class='' rect=1920,206,23,15
+    ControlType.HeaderItem id='' name='A' class='' rect=1943,206,30,15
+    ControlType.HeaderItem id='' name='B' class='' rect=1973,206,30,15
+    ControlType.HeaderItem id='' name='C' class='' rect=2003,206,30,15
+    ControlType.HeaderItem id='' name='D' class='' rect=2033,206,81,15
+    ControlType.HeaderItem id='' name='E' class='' rect=2114,206,81,15
+    ControlType.HeaderItem id='' name='F' class='' rect=2195,206,81,15
+    ControlType.HeaderItem id='' name='G' class='' rect=2276,206,101,15
+    ControlType.HeaderItem id='' name='H' class='' rect=2377,206,101,15
+    ControlType.HeaderItem id='' name='I' class='' rect=2478,206,121,15
+    ControlType.HeaderItem id='' name='J' class='' rect=2599,206,151,15
+    ControlType.HeaderItem id='' name='K' class='' rect=2750,206,101,15
+    ControlType.HeaderItem id='' name='L' class='' rect=2851,206,88,15
+    ControlType.HeaderItem id='' name='M' class='' rect=2939,206,229,15
+    ControlType.HeaderItem id='' name='N' class='' rect=3168,206,125,15
+    ControlType.HeaderItem id='' name='O' class='' rect=3293,206,60,15
+    ControlType.HeaderItem id='' name='P' class='' rect=3353,206,81,15
+    ControlType.HeaderItem id='' name='Q' class='' rect=3434,206,81,15
+    ControlType.HeaderItem id='' name='R' class='' rect=3515,206,81,15
+    ControlType.HeaderItem id='' name='S' class='' rect=3596,206,101,15
+    ControlType.HeaderItem id='' name='T' class='' rect=3697,206,101,15
+    ControlType.HeaderItem id='' name='U' class='' rect=3798,206,101,15
+    ControlType.HeaderItem id='' name='1' class='' rect=1920,221,23,26
+    ControlType.DataItem id='' name='A1' class='' rect=1943,221,5789,26
+    ControlType.HeaderItem id='' name='2' class='' rect=1920,247,23,30
+    ControlType.DataItem id='' name='A2' class='' rect=1943,247,30,30
+    ControlType.DataItem id='' name='B2' class='' rect=1973,247,30,30
+    ControlType.DataItem id='' name='C2' class='' rect=2003,247,30,30
+    ControlType.DataItem id='' name='D2' class='' rect=2033,247,81,30
+    ControlType.DataItem id='' name='E2' class='' rect=2114,247,81,30
+    ControlType.DataItem id='' name='F2' class='' rect=2195,247,81,30
+    ControlType.DataItem id='' name='G2' class='' rect=2276,247,101,30
+    ControlType.DataItem id='' name='H2' class='' rect=2377,247,101,30
+    ControlType.DataItem id='' name='I2' class='' rect=2478,247,121,30
+    ControlType.DataItem id='' name='J2' class='' rect=2599,247,151,30
+    ControlType.DataItem id='' name='K2' class='' rect=2750,247,101,30
+    ControlType.DataItem id='' name='L2' class='' rect=2851,247,88,30
+    ControlType.DataItem id='' name='M2' class='' rect=2939,247,229,30
+    ControlType.DataItem id='' name='N2' class='' rect=3168,247,125,30
+    ControlType.DataItem id='' name='O2' class='' rect=3293,247,60,30
+    ControlType.DataItem id='' name='P2' class='' rect=3353,247,81,30
+    ControlType.DataItem id='' name='Q2' class='' rect=3434,247,81,30
+    ControlType.DataItem id='' name='R2' class='' rect=3515,247,81,30
+    ControlType.DataItem id='' name='S2' class='' rect=3596,247,101,30
+    ControlType.DataItem id='' name='T2' class='' rect=3697,247,101,30
+    ControlType.DataItem id='' name='U2' class='' rect=3798,247,101,30
+    ControlType.HeaderItem id='' name='3' class='' rect=1920,277,23,19
+    ControlType.DataItem id='' name='A3' class='' rect=1943,277,30,19
+    ControlType.DataItem id='' name='B3' class='' rect=1973,277,30,19
+    ControlType.DataItem id='' name='C3' class='' rect=2003,277,30,19
+    ControlType.DataItem id='' name='D3' class='' rect=2033,277,81,19
+    ControlType.DataItem id='' name='E3' class='' rect=2114,277,81,19
+    ControlType.DataItem id='' name='F3' class='' rect=2195,277,81,19
+    ControlType.DataItem id='' name='G3' class='' rect=2276,277,101,19
+    ControlType.DataItem id='' name='H3' class='' rect=2377,277,101,19
+    ControlType.DataItem id='' name='I3' class='' rect=2478,277,121,19
+    ControlType.DataItem id='' name='J3' class='' rect=2599,277,151,19
+    ControlType.DataItem id='' name='K3' class='' rect=2750,277,101,19
+    ControlType.DataItem id='' name='L3' class='' rect=2851,277,88,19
+    ControlType.DataItem id='' name='M3' class='' rect=2939,277,229,19
+    ControlType.DataItem id='' name='N3' class='' rect=3168,277,125,19
+    ControlType.DataItem id='' name='O3' class='' rect=3293,277,60,19
+    ControlType.DataItem id='' name='P3' class='' rect=3353,277,81,19
+    ControlType.DataItem id='' name='Q3' class='' rect=3434,277,81,19
+    ControlType.DataItem id='' name='R3' class='' rect=3515,277,81,19
+    ControlType.DataItem id='' name='S3' class='' rect=3596,277,101,19
+    ControlType.DataItem id='' name='T3' class='' rect=3697,277,101,19
+    ControlType.DataItem id='' name='U3' class='' rect=3798,277,101,19
+    ControlType.HeaderItem id='' name='4' class='' rect=1920,296,23,19
+    ControlType.DataItem id='' name='A4' class='' rect=1943,296,30,19
+    ControlType.DataItem id='' name='B4' class='' rect=1973,296,30,19
+    ControlType.DataItem id='' name='C4' class='' rect=2003,296,30,19
+    ControlType.DataItem id='' name='D4' class='' rect=2033,296,81,19
+    ControlType.DataItem id='' name='E4' class='' rect=2114,296,81,19
+    ControlType.DataItem id='' name='F4' class='' rect=2195,296,81,19
+    ControlType.DataItem id='' name='G4' class='' rect=2276,296,101,19
+    ControlType.DataItem id='' name='H4' class='' rect=2377,296,101,19
+    ControlType.DataItem id='' name='I4' class='' rect=2478,296,121,19
+    ControlType.DataItem id='' name='J4' class='' rect=2599,296,151,19
+    ControlType.DataItem id='' name='K4' class='' rect=2750,296,101,19
+    ControlType.DataItem id='' name='L4' class='' rect=2851,296,88,19
+    ControlType.DataItem id='' name='M4' class='' rect=2939,296,229,19
+    ControlType.DataItem id='' name='N4' class='' rect=3168,296,125,19
+    ControlType.DataItem id='' name='O4' class='' rect=3293,296,60,19
+    ControlType.DataItem id='' name='P4' class='' rect=3353,296,81,19
+    ControlType.DataItem id='' name='Q4' class='' rect=3434,296,81,19
+    ControlType.DataItem id='' name='R4' class='' rect=3515,296,81,19
+    ControlType.DataItem id='' name='S4' class='' rect=3596,296,101,19
+    ControlType.DataItem id='' name='T4' class='' rect=3697,296,101,19
+    ControlType.DataItem id='' name='U4' class='' rect=3798,296,101,19
+    ControlType.HeaderItem id='' name='5' class='' rect=1920,315,23,19
+    ControlType.DataItem id='' name='A5' class='' rect=1943,315,30,19
+    ControlType.DataItem id='' name='B5' class='' rect=1973,315,30,19
+    ControlType.DataItem id='' name='C5' class='' rect=2003,315,30,19
+    ControlType.DataItem id='' name='D5' class='' rect=2033,315,81,19
+    ControlType.DataItem id='' name='E5' class='' rect=2114,315,81,19
+    ControlType.DataItem id='' name='F5' class='' rect=2195,315,81,19
+    ControlType.DataItem id='' name='G5' class='' rect=2276,315,101,19
+    ControlType.DataItem id='' name='H5' class='' rect=2377,315,101,19
+    ControlType.DataItem id='' name='I5' class='' rect=2478,315,121,19
+    ControlType.DataItem id='' name='J5' class='' rect=2599,315,151,19
+    ControlType.DataItem id='' name='K5' class='' rect=2750,315,101,19
+    ControlType.DataItem id='' name='L5' class='' rect=2851,315,88,19
+    ControlType.DataItem id='' name='M5' class='' rect=2939,315,229,19
+    ControlType.DataItem id='' name='N5' class='' rect=3168,315,125,19
+    ControlType.DataItem id='' name='O5' class='' rect=3293,315,60,19
+    ControlType.DataItem id='' name='P5' class='' rect=3353,315,81,19
+    ControlType.DataItem id='' name='Q5' class='' rect=3434,315,81,19
+    ControlType.DataItem id='' name='R5' class='' rect=3515,315,81,19
+    ControlType.DataItem id='' name='S5' class='' rect=3596,315,101,19
+    ControlType.DataItem id='' name='T5' class='' rect=3697,315,101,19
+    ControlType.DataItem id='' name='U5' class='' rect=3798,315,101,19
+    ControlType.HeaderItem id='' name='6' class='' rect=1920,334,23,19
+    ControlType.DataItem id='' name='A6' class='' rect=1943,334,30,19
+    ControlType.DataItem id='' name='B6' class='' rect=1973,334,30,19
+    ControlType.DataItem id='' name='C6' class='' rect=2003,334,30,19
+    ControlType.DataItem id='' name='D6' class='' rect=2033,334,81,19
+    ControlType.DataItem id='' name='E6' class='' rect=2114,334,81,19
+    ControlType.DataItem id='' name='F6' class='' rect=2195,334,81,19
+    ControlType.DataItem id='' name='G6' class='' rect=2276,334,101,19
+    ControlType.DataItem id='' name='H6' class='' rect=2377,334,101,19
+    ControlType.DataItem id='' name='I6' class='' rect=2478,334,121,19
+    ControlType.DataItem id='' name='J6' class='' rect=2599,334,151,19
+    ControlType.DataItem id='' name='K6' class='' rect=2750,334,101,19
+    ControlType.DataItem id='' name='L6' class='' rect=2851,334,88,19
+    ControlType.DataItem id='' name='M6' class='' rect=2939,334,229,19
+    ControlType.DataItem id='' name='N6' class='' rect=3168,334,125,19
+    ControlType.DataItem id='' name='O6' class='' rect=3293,334,60,19
+    ControlType.DataItem id='' name='P6' class='' rect=3353,334,81,19
+    ControlType.DataItem id='' name='Q6' class='' rect=3434,334,81,19
+    ControlType.DataItem id='' name='R6' class='' rect=3515,334,81,19
+    ControlType.DataItem id='' name='S6' class='' rect=3596,334,101,19
+    ControlType.DataItem id='' name='T6' class='' rect=3697,334,101,19
+    ControlType.DataItem id='' name='U6' class='' rect=3798,334,101,19
+    ControlType.HeaderItem id='' name='7' class='' rect=1920,353,23,19
+    ControlType.DataItem id='' name='A7' class='' rect=1943,353,30,19
+    ControlType.DataItem id='' name='B7' class='' rect=1973,353,30,19
+    ControlType.DataItem id='' name='C7' class='' rect=2003,353,30,19
+    ControlType.DataItem id='' name='D7' class='' rect=2033,353,81,19
+    ControlType.DataItem id='' name='E7' class='' rect=2114,353,81,19
+    ControlType.DataItem id='' name='F7' class='' rect=2195,353,81,19
+    ControlType.DataItem id='' name='G7' class='' rect=2276,353,101,19
+    ControlType.DataItem id='' name='H7' class='' rect=2377,353,101,19
+    ControlType.DataItem id='' name='I7' class='' rect=2478,353,121,19
+    ControlType.DataItem id='' name='J7' class='' rect=2599,353,151,19
+    ControlType.DataItem id='' name='K7' class='' rect=2750,353,101,19
+    ControlType.DataItem id='' name='L7' class='' rect=2851,353,88,19
+    ControlType.DataItem id='' name='M7' class='' rect=2939,353,229,19
+    ControlType.DataItem id='' name='N7' class='' rect=3168,353,125,19
+    ControlType.DataItem id='' name='O7' class='' rect=3293,353,60,19
+    ControlType.DataItem id='' name='P7' class='' rect=3353,353,81,19
+    ControlType.DataItem id='' name='Q7' class='' rect=3434,353,81,19
+    ControlType.DataItem id='' name='R7' class='' rect=3515,353,81,19
+    ControlType.DataItem id='' name='S7' class='' rect=3596,353,101,19
+    ControlType.DataItem id='' name='T7' class='' rect=3697,353,101,19
+    ControlType.DataItem id='' name='U7' class='' rect=3798,353,101,19
+    ControlType.HeaderItem id='' name='8' class='' rect=1920,372,23,19
+    ControlType.DataItem id='' name='A8' class='' rect=1943,372,30,19
+    ControlType.DataItem id='' name='B8' class='' rect=1973,372,30,19
+    ControlType.DataItem id='' name='C8' class='' rect=2003,372,30,19
+    ControlType.DataItem id='' name='D8' class='' rect=2033,372,81,19
+    ControlType.DataItem id='' name='E8' class='' rect=2114,372,81,19
+    ControlType.DataItem id='' name='F8' class='' rect=2195,372,81,19
+    ControlType.DataItem id='' name='G8' class='' rect=2276,372,101,19
+    ControlType.DataItem id='' name='H8' class='' rect=2377,372,101,19
+    ControlType.DataItem id='' name='I8' class='' rect=2478,372,121,19
+    ControlType.DataItem id='' name='J8' class='' rect=2599,372,151,19
+    ControlType.DataItem id='' name='K8' class='' rect=2750,372,101,19
+    ControlType.DataItem id='' name='L8' class='' rect=2851,372,88,19
+    ControlType.DataItem id='' name='M8' class='' rect=2939,372,229,19
+    ControlType.DataItem id='' name='N8' class='' rect=3168,372,125,19
+    ControlType.DataItem id='' name='O8' class='' rect=3293,372,60,19
+    ControlType.DataItem id='' name='P8' class='' rect=3353,372,81,19
+    ControlType.DataItem id='' name='Q8' class='' rect=3434,372,81,19
+    ControlType.DataItem id='' name='R8' class='' rect=3515,372,81,19
+    ControlType.DataItem id='' name='S8' class='' rect=3596,372,101,19
+    ControlType.DataItem id='' name='T8' class='' rect=3697,372,101,19
+    ControlType.DataItem id='' name='U8' class='' rect=3798,372,101,19
+    ControlType.HeaderItem id='' name='9' class='' rect=1920,391,23,19
+    ControlType.DataItem id='' name='A9' class='' rect=1943,391,30,19
+    ControlType.DataItem id='' name='B9' class='' rect=1973,391,30,19
+    ControlType.DataItem id='' name='C9' class='' rect=2003,391,30,19
+    ControlType.DataItem id='' name='D9' class='' rect=2033,391,81,19
+    ControlType.DataItem id='' name='E9' class='' rect=2114,391,81,19
+    ControlType.DataItem id='' name='F9' class='' rect=2195,391,81,19
+    ControlType.DataItem id='' name='G9' class='' rect=2276,391,101,19
+    ControlType.DataItem id='' name='H9' class='' rect=2377,391,101,19
+    ControlType.DataItem id='' name='I9' class='' rect=2478,391,121,19
+    ControlType.DataItem id='' name='J9' class='' rect=2599,391,151,19
+    ControlType.DataItem id='' name='K9' class='' rect=2750,391,101,19
+    ControlType.DataItem id='' name='L9' class='' rect=2851,391,88,19
+    ControlType.DataItem id='' name='M9' class='' rect=2939,391,229,19
+    ControlType.DataItem id='' name='N9' class='' rect=3168,391,125,19
+    ControlType.DataItem id='' name='O9' class='' rect=3293,391,60,19
+    ControlType.DataItem id='' name='P9' class='' rect=3353,391,81,19
+    ControlType.DataItem id='' name='Q9' class='' rect=3434,391,81,19
+    ControlType.DataItem id='' name='R9' class='' rect=3515,391,81,19
+    ControlType.DataItem id='' name='S9' class='' rect=3596,391,101,19
+    ControlType.DataItem id='' name='T9' class='' rect=3697,391,101,19
+    ControlType.DataItem id='' name='U9' class='' rect=3798,391,101,19
+    ControlType.HeaderItem id='' name='10' class='' rect=1920,410,23,19
+    ControlType.DataItem id='' name='A10' class='' rect=1943,410,30,19
+    ControlType.DataItem id='' name='B10' class='' rect=1973,410,30,19
+    ControlType.DataItem id='' name='C10' class='' rect=2003,410,30,19
+    ControlType.DataItem id='' name='D10' class='' rect=2033,410,81,19
+    ControlType.DataItem id='' name='E10' class='' rect=2114,410,81,19
+    ControlType.DataItem id='' name='F10' class='' rect=2195,410,81,19
+    ControlType.DataItem id='' name='G10' class='' rect=2276,410,101,19
+    ControlType.DataItem id='' name='H10' class='' rect=2377,410,101,19
+    ControlType.DataItem id='' name='I10' class='' rect=2478,410,121,19
+    ControlType.DataItem id='' name='J10' class='' rect=2599,410,151,19
+    ControlType.DataItem id='' name='K10' class='' rect=2750,410,101,19
+    ControlType.DataItem id='' name='L10' class='' rect=2851,410,88,19
+    ControlType.DataItem id='' name='M10' class='' rect=2939,410,229,19
+    ControlType.DataItem id='' name='N10' class='' rect=3168,410,125,19
+    ControlType.DataItem id='' name='O10' class='' rect=3293,410,60,19
+    ControlType.DataItem id='' name='P10' class='' rect=3353,410,81,19
+    ControlType.DataItem id='' name='Q10' class='' rect=3434,410,81,19
+    ControlType.DataItem id='' name='R10' class='' rect=3515,410,81,19
+    ControlType.DataItem id='' name='S10' class='' rect=3596,410,101,19
+    ControlType.DataItem id='' name='T10' class='' rect=3697,410,101,19
+    ControlType.DataItem id='' name='U10' class='' rect=3798,410,101,19
+    ControlType.HeaderItem id='' name='11' class='' rect=1920,429,23,19
+    ControlType.DataItem id='' name='A11' class='' rect=1943,429,30,19
+    ControlType.DataItem id='' name='B11' class='' rect=1973,429,30,19
+    ControlType.DataItem id='' name='C11' class='' rect=2003,429,30,19
+    ControlType.DataItem id='' name='D11' class='' rect=2033,429,81,19
+    ControlType.DataItem id='' name='E11' class='' rect=2114,429,81,19
+    ControlType.DataItem id='' name='F11' class='' rect=2195,429,81,19
+    ControlType.DataItem id='' name='G11' class='' rect=2276,429,101,19
+    ControlType.DataItem id='' name='H11' class='' rect=2377,429,101,19
+    ControlType.DataItem id='' name='I11' class='' rect=2478,429,121,19
+    ControlType.DataItem id='' name='J11' class='' rect=2599,429,151,19
+    ControlType.DataItem id='' name='K11' class='' rect=2750,429,101,19
+    ControlType.DataItem id='' name='L11' class='' rect=2851,429,88,19
+    ControlType.DataItem id='' name='M11' class='' rect=2939,429,229,19
+    ControlType.DataItem id='' name='N11' class='' rect=3168,429,125,19
+    ControlType.DataItem id='' name='O11' class='' rect=3293,429,60,19
+    ControlType.DataItem id='' name='P11' class='' rect=3353,429,81,19
+    ControlType.DataItem id='' name='Q11' class='' rect=3434,429,81,19
+    ControlType.DataItem id='' name='R11' class='' rect=3515,429,81,19
+    ControlType.DataItem id='' name='S11' class='' rect=3596,429,101,19
+    ControlType.DataItem id='' name='T11' class='' rect=3697,429,101,19
+    ControlType.DataItem id='' name='U11' class='' rect=3798,429,101,19
+    ControlType.HeaderItem id='' name='12' class='' rect=1920,448,23,19
+    ControlType.DataItem id='' name='A12' class='' rect=1943,448,30,19
+    ControlType.DataItem id='' name='B12' class='' rect=1973,448,30,19
+    ControlType.DataItem id='' name='C12' class='' rect=2003,448,30,19
+    ControlType.DataItem id='' name='D12' class='' rect=2033,448,81,19
+    ControlType.DataItem id='' name='E12' class='' rect=2114,448,81,19
+    ControlType.DataItem id='' name='F12' class='' rect=2195,448,81,19
+    ControlType.DataItem id='' name='G12' class='' rect=2276,448,101,19
+    ControlType.DataItem id='' name='H12' class='' rect=2377,448,101,19
+    ControlType.DataItem id='' name='I12' class='' rect=2478,448,121,19
+    ControlType.DataItem id='' name='J12' class='' rect=2599,448,151,19
+    ControlType.DataItem id='' name='K12' class='' rect=2750,448,101,19
+    ControlType.DataItem id='' name='L12' class='' rect=2851,448,88,19
+    ControlType.DataItem id='' name='M12' class='' rect=2939,448,229,19
+    ControlType.DataItem id='' name='N12' class='' rect=3168,448,125,19
+    ControlType.DataItem id='' name='O12' class='' rect=3293,448,60,19
+    ControlType.DataItem id='' name='P12' class='' rect=3353,448,81,19
+    ControlType.DataItem id='' name='Q12' class='' rect=3434,448,81,19
+    ControlType.DataItem id='' name='R12' class='' rect=3515,448,81,19
+    ControlType.DataItem id='' name='S12' class='' rect=3596,448,101,19
+    ControlType.DataItem id='' name='T12' class='' rect=3697,448,101,19
+    ControlType.DataItem id='' name='U12' class='' rect=3798,448,101,19
+    ControlType.HeaderItem id='' name='13' class='' rect=1920,467,23,19
+    ControlType.DataItem id='' name='A13' class='' rect=1943,467,30,19
+    ControlType.DataItem id='' name='B13' class='' rect=1973,467,30,19
+    ControlType.DataItem id='' name='C13' class='' rect=2003,467,30,19
+    ControlType.DataItem id='' name='D13' class='' rect=2033,467,81,19
+    ControlType.DataItem id='' name='E13' class='' rect=2114,467,81,19
+    ControlType.DataItem id='' name='F13' class='' rect=2195,467,81,19
+    ControlType.DataItem id='' name='G13' class='' rect=2276,467,101,19
+    ControlType.DataItem id='' name='H13' class='' rect=2377,467,101,19
+    ControlType.DataItem id='' name='I13' class='' rect=2478,467,121,19
+    ControlType.DataItem id='' name='J13' class='' rect=2599,467,151,19
+    ControlType.DataItem id='' name='K13' class='' rect=2750,467,101,19
+    ControlType.DataItem id='' name='L13' class='' rect=2851,467,88,19
+    ControlType.DataItem id='' name='M13' class='' rect=2939,467,229,19
+    ControlType.DataItem id='' name='N13' class='' rect=3168,467,125,19
+    ControlType.DataItem id='' name='O13' class='' rect=3293,467,60,19
+    ControlType.DataItem id='' name='P13' class='' rect=3353,467,81,19
+    ControlType.DataItem id='' name='Q13' class='' rect=3434,467,81,19
+    ControlType.DataItem id='' name='R13' class='' rect=3515,467,81,19
+    ControlType.DataItem id='' name='S13' class='' rect=3596,467,101,19
+    ControlType.DataItem id='' name='T13' class='' rect=3697,467,101,19
+    ControlType.DataItem id='' name='U13' class='' rect=3798,467,101,19
+    ControlType.HeaderItem id='' name='14' class='' rect=1920,486,23,19
+    ControlType.DataItem id='' name='A14' class='' rect=1943,486,30,19
+    ControlType.DataItem id='' name='B14' class='' rect=1973,486,30,19
+    ControlType.DataItem id='' name='C14' class='' rect=2003,486,30,19
+    ControlType.DataItem id='' name='D14' class='' rect=2033,486,81,19
+    ControlType.DataItem id='' name='E14' class='' rect=2114,486,81,19
+    ControlType.DataItem id='' name='F14' class='' rect=2195,486,81,19
+    ControlType.DataItem id='' name='G14' class='' rect=2276,486,101,19
+    ControlType.DataItem id='' name='H14' class='' rect=2377,486,101,19
+    ControlType.DataItem id='' name='I14' class='' rect=2478,486,121,19
+    ControlType.DataItem id='' name='J14' class='' rect=2599,486,151,19
+    ControlType.DataItem id='' name='K14' class='' rect=2750,486,101,19
+    ControlType.DataItem id='' name='L14' class='' rect=2851,486,88,19
+    ControlType.DataItem id='' name='M14' class='' rect=2939,486,229,19
+    ControlType.DataItem id='' name='N14' class='' rect=3168,486,125,19
+    ControlType.DataItem id='' name='O14' class='' rect=3293,486,60,19
+    ControlType.DataItem id='' name='P14' class='' rect=3353,486,81,19
+    ControlType.DataItem id='' name='Q14' class='' rect=3434,486,81,19
+    ControlType.DataItem id='' name='R14' class='' rect=3515,486,81,19
+    ControlType.DataItem id='' name='S14' class='' rect=3596,486,101,19
+    ControlType.DataItem id='' name='T14' class='' rect=3697,486,101,19
+    ControlType.DataItem id='' name='U14' class='' rect=3798,486,101,19
+    ControlType.HeaderItem id='' name='15' class='' rect=1920,505,23,19
+    ControlType.DataItem id='' name='A15' class='' rect=1943,505,30,19
+    ControlType.DataItem id='' name='B15' class='' rect=1973,505,30,19
+    ControlType.DataItem id='' name='C15' class='' rect=2003,505,30,19
+    ControlType.DataItem id='' name='D15' class='' rect=2033,505,81,19
+    ControlType.DataItem id='' name='E15' class='' rect=2114,505,81,19
+    ControlType.DataItem id='' name='F15' class='' rect=2195,505,81,19
+    ControlType.DataItem id='' name='G15' class='' rect=2276,505,101,19
+    ControlType.DataItem id='' name='H15' class='' rect=2377,505,101,19
+    ControlType.DataItem id='' name='I15' class='' rect=2478,505,121,19
+    ControlType.DataItem id='' name='J15' class='' rect=2599,505,151,19
+    ControlType.DataItem id='' name='K15' class='' rect=2750,505,101,19
+    ControlType.DataItem id='' name='L15' class='' rect=2851,505,88,19
+    ControlType.DataItem id='' name='M15' class='' rect=2939,505,229,19
+    ControlType.DataItem id='' name='N15' class='' rect=3168,505,125,19
+    ControlType.DataItem id='' name='O15' class='' rect=3293,505,60,19
+    ControlType.DataItem id='' name='P15' class='' rect=3353,505,81,19
+    ControlType.DataItem id='' name='Q15' class='' rect=3434,505,81,19
+    ControlType.DataItem id='' name='R15' class='' rect=3515,505,81,19
+    ControlType.DataItem id='' name='S15' class='' rect=3596,505,101,19
+    ControlType.DataItem id='' name='T15' class='' rect=3697,505,101,19
+    ControlType.DataItem id='' name='U15' class='' rect=3798,505,101,19
+    ControlType.HeaderItem id='' name='16' class='' rect=1920,524,23,19
+    ControlType.DataItem id='' name='A16' class='' rect=1943,524,30,19
+    ControlType.DataItem id='' name='B16' class='' rect=1973,524,30,19
+    ControlType.DataItem id='' name='C16' class='' rect=2003,524,30,19
+    ControlType.DataItem id='' name='D16' class='' rect=2033,524,81,19
+    ControlType.DataItem id='' name='E16' class='' rect=2114,524,81,19
+    ControlType.DataItem id='' name='F16' class='' rect=2195,524,81,19
+    ControlType.DataItem id='' name='G16' class='' rect=2276,524,101,19
+    ControlType.DataItem id='' name='H16' class='' rect=2377,524,101,19
+    ControlType.DataItem id='' name='I16' class='' rect=2478,524,121,19
+    ControlType.DataItem id='' name='J16' class='' rect=2599,524,151,19
+    ControlType.DataItem id='' name='K16' class='' rect=2750,524,101,19
+    ControlType.DataItem id='' name='L16' class='' rect=2851,524,88,19
+    ControlType.DataItem id='' name='M16' class='' rect=2939,524,229,19
+    ControlType.DataItem id='' name='N16' class='' rect=3168,524,125,19
+    ControlType.DataItem id='' name='O16' class='' rect=3293,524,60,19
+    ControlType.DataItem id='' name='P16' class='' rect=3353,524,81,19
+    ControlType.DataItem id='' name='Q16' class='' rect=3434,524,81,19
+    ControlType.DataItem id='' name='R16' class='' rect=3515,524,81,19
+    ControlType.DataItem id='' name='S16' class='' rect=3596,524,101,19
+    ControlType.DataItem id='' name='T16' class='' rect=3697,524,101,19
+    ControlType.DataItem id='' name='U16' class='' rect=3798,524,101,19
+    ControlType.HeaderItem id='' name='17' class='' rect=1920,543,23,19
+    ControlType.DataItem id='' name='A17' class='' rect=1943,543,30,19
+    ControlType.DataItem id='' name='B17' class='' rect=1973,543,30,19
+    ControlType.DataItem id='' name='C17' class='' rect=2003,543,30,19
+    ControlType.DataItem id='' name='D17' class='' rect=2033,543,81,19
+    ControlType.DataItem id='' name='E17' class='' rect=2114,543,81,19
+    ControlType.DataItem id='' name='F17' class='' rect=2195,543,81,19
+    ControlType.DataItem id='' name='G17' class='' rect=2276,543,101,19
+    ControlType.DataItem id='' name='H17' class='' rect=2377,543,101,19
+    ControlType.DataItem id='' name='I17' class='' rect=2478,543,121,19
+    ControlType.DataItem id='' name='J17' class='' rect=2599,543,151,19
+    ControlType.DataItem id='' name='K17' class='' rect=2750,543,101,19
+    ControlType.DataItem id='' name='L17' class='' rect=2851,543,88,19
+    ControlType.DataItem id='' name='M17' class='' rect=2939,543,229,19
+    ControlType.DataItem id='' name='N17' class='' rect=3168,543,125,19
+    ControlType.DataItem id='' name='O17' class='' rect=3293,543,60,19
+    ControlType.DataItem id='' name='P17' class='' rect=3353,543,81,19
+    ControlType.DataItem id='' name='Q17' class='' rect=3434,543,81,19
+    ControlType.DataItem id='' name='R17' class='' rect=3515,543,81,19
+    ControlType.DataItem id='' name='S17' class='' rect=3596,543,101,19
+    ControlType.DataItem id='' name='T17' class='' rect=3697,543,101,19
+    ControlType.DataItem id='' name='U17' class='' rect=3798,543,101,19
+    ControlType.HeaderItem id='' name='18' class='' rect=1920,562,23,19
+    ControlType.DataItem id='' name='A18' class='' rect=1943,562,30,19
+    ControlType.DataItem id='' name='B18' class='' rect=1973,562,30,19
+    ControlType.DataItem id='' name='C18' class='' rect=2003,562,30,19
+    ControlType.DataItem id='' name='D18' class='' rect=2033,562,81,19
+    ControlType.DataItem id='' name='E18' class='' rect=2114,562,81,19
+    ControlType.DataItem id='' name='F18' class='' rect=2195,562,81,19
+    ControlType.DataItem id='' name='G18' class='' rect=2276,562,101,19
+    ControlType.DataItem id='' name='H18' class='' rect=2377,562,101,19
+    ControlType.DataItem id='' name='I18' class='' rect=2478,562,121,19
+    ControlType.DataItem id='' name='J18' class='' rect=2599,562,151,19
+    ControlType.DataItem id='' name='K18' class='' rect=2750,562,101,19
+    ControlType.DataItem id='' name='L18' class='' rect=2851,562,88,19
+    ControlType.DataItem id='' name='M18' class='' rect=2939,562,229,19
+    ControlType.DataItem id='' name='N18' class='' rect=3168,562,125,19
+    ControlType.DataItem id='' name='O18' class='' rect=3293,562,60,19
+    ControlType.DataItem id='' name='P18' class='' rect=3353,562,81,19
+    ControlType.DataItem id='' name='Q18' class='' rect=3434,562,81,19
+    ControlType.DataItem id='' name='R18' class='' rect=3515,562,81,19
+    ControlType.DataItem id='' name='S18' class='' rect=3596,562,101,19
+    ControlType.DataItem id='' name='T18' class='' rect=3697,562,101,19
+    ControlType.DataItem id='' name='U18' class='' rect=3798,562,101,19
+    ControlType.HeaderItem id='' name='19' class='' rect=1920,581,23,19
+    ControlType.DataItem id='' name='A19' class='' rect=1943,581,30,19
+    ControlType.DataItem id='' name='B19' class='' rect=1973,581,30,19
+    ControlType.DataItem id='' name='C19' class='' rect=2003,581,30,19
+    ControlType.DataItem id='' name='D19' class='' rect=2033,581,81,19
+    ControlType.DataItem id='' name='E19' class='' rect=2114,581,81,19
+    ControlType.DataItem id='' name='F19' class='' rect=2195,581,81,19
+    ControlType.DataItem id='' name='G19' class='' rect=2276,581,101,19
+    ControlType.DataItem id='' name='H19' class='' rect=2377,581,101,19
+    ControlType.DataItem id='' name='I19' class='' rect=2478,581,121,19
+    ControlType.DataItem id='' name='J19' class='' rect=2599,581,151,19
+    ControlType.DataItem id='' name='K19' class='' rect=2750,581,101,19
+    ControlType.DataItem id='' name='L19' class='' rect=2851,581,88,19
+    ControlType.DataItem id='' name='M19' class='' rect=2939,581,229,19
+    ControlType.DataItem id='' name='N19' class='' rect=3168,581,125,19
+    ControlType.DataItem id='' name='O19' class='' rect=3293,581,60,19
+    ControlType.DataItem id='' name='P19' class='' rect=3353,581,81,19
+    ControlType.DataItem id='' name='Q19' class='' rect=3434,581,81,19
+    ControlType.DataItem id='' name='R19' class='' rect=3515,581,81,19
+    ControlType.DataItem id='' name='S19' class='' rect=3596,581,101,19
+    ControlType.DataItem id='' name='T19' class='' rect=3697,581,101,19
+    ControlType.DataItem id='' name='U19' class='' rect=3798,581,101,19
+    ControlType.HeaderItem id='' name='20' class='' rect=1920,600,23,19
+    ControlType.DataItem id='' name='A20' class='' rect=1943,600,30,19
+    ControlType.DataItem id='' name='B20' class='' rect=1973,600,30,19
+    ControlType.DataItem id='' name='C20' class='' rect=2003,600,30,19
+    ControlType.DataItem id='' name='D20' class='' rect=2033,600,81,19
+    ControlType.DataItem id='' name='E20' class='' rect=2114,600,81,19
+    ControlType.DataItem id='' name='F20' class='' rect=2195,600,81,19
+    ControlType.DataItem id='' name='G20' class='' rect=2276,600,101,19
+    ControlType.DataItem id='' name='H20' class='' rect=2377,600,101,19
+    ControlType.DataItem id='' name='I20' class='' rect=2478,600,121,19
+    ControlType.DataItem id='' name='J20' class='' rect=2599,600,151,19
+    ControlType.DataItem id='' name='K20' class='' rect=2750,600,101,19
+    ControlType.DataItem id='' name='L20' class='' rect=2851,600,88,19
+    ControlType.DataItem id='' name='M20' class='' rect=2939,600,229,19
+    ControlType.DataItem id='' name='N20' class='' rect=3168,600,125,19
+    ControlType.DataItem id='' name='O20' class='' rect=3293,600,60,19
+    ControlType.DataItem id='' name='P20' class='' rect=3353,600,81,19
+    ControlType.DataItem id='' name='Q20' class='' rect=3434,600,81,19
+    ControlType.DataItem id='' name='R20' class='' rect=3515,600,81,19
+    ControlType.DataItem id='' name='S20' class='' rect=3596,600,101,19
+    ControlType.DataItem id='' name='T20' class='' rect=3697,600,101,19
+    ControlType.DataItem id='' name='U20' class='' rect=3798,600,101,19
+    ControlType.HeaderItem id='' name='21' class='' rect=1920,619,23,19
+    ControlType.DataItem id='' name='A21' class='' rect=1943,619,30,19
+    ControlType.DataItem id='' name='B21' class='' rect=1973,619,30,19
+    ControlType.DataItem id='' name='C21' class='' rect=2003,619,30,19
+    ControlType.DataItem id='' name='D21' class='' rect=2033,619,81,19
+    ControlType.DataItem id='' name='E21' class='' rect=2114,619,81,19
+    ControlType.DataItem id='' name='F21' class='' rect=2195,619,81,19
+    ControlType.DataItem id='' name='G21' class='' rect=2276,619,101,19
+    ControlType.DataItem id='' name='H21' class='' rect=2377,619,101,19
+    ControlType.DataItem id='' name='I21' class='' rect=2478,619,121,19
+    ControlType.DataItem id='' name='J21' class='' rect=2599,619,151,19
+    ControlType.DataItem id='' name='K21' class='' rect=2750,619,101,19
+    ControlType.DataItem id='' name='L21' class='' rect=2851,619,88,19
+    ControlType.DataItem id='' name='M21' class='' rect=2939,619,229,19
+    ControlType.DataItem id='' name='N21' class='' rect=3168,619,125,19
+    ControlType.DataItem id='' name='O21' class='' rect=3293,619,60,19
+    ControlType.DataItem id='' name='P21' class='' rect=3353,619,81,19
+    ControlType.DataItem id='' name='Q21' class='' rect=3434,619,81,19
+    ControlType.DataItem id='' name='R21' class='' rect=3515,619,81,19
+    ControlType.DataItem id='' name='S21' class='' rect=3596,619,101,19
+    ControlType.DataItem id='' name='T21' class='' rect=3697,619,101,19
+    ControlType.DataItem id='' name='U21' class='' rect=3798,619,101,19
+    ControlType.HeaderItem id='' name='22' class='' rect=1920,638,23,19
+    ControlType.DataItem id='' name='A22' class='' rect=1943,638,30,19
+    ControlType.DataItem id='' name='B22' class='' rect=1973,638,30,19
+    ControlType.DataItem id='' name='C22' class='' rect=2003,638,30,19
+    ControlType.DataItem id='' name='D22' class='' rect=2033,638,81,19
+    ControlType.DataItem id='' name='E22' class='' rect=2114,638,81,19
+    ControlType.DataItem id='' name='F22' class='' rect=2195,638,81,19
+    ControlType.DataItem id='' name='G22' class='' rect=2276,638,101,19
+    ControlType.DataItem id='' name='H22' class='' rect=2377,638,101,19
+    ControlType.DataItem id='' name='I22' class='' rect=2478,638,121,19
+    ControlType.DataItem id='' name='J22' class='' rect=2599,638,151,19
+    ControlType.DataItem id='' name='K22' class='' rect=2750,638,101,19
+    ControlType.DataItem id='' name='L22' class='' rect=2851,638,88,19
+    ControlType.DataItem id='' name='M22' class='' rect=2939,638,229,19
+    ControlType.DataItem id='' name='N22' class='' rect=3168,638,125,19
+    ControlType.DataItem id='' name='O22' class='' rect=3293,638,60,19
+    ControlType.DataItem id='' name='P22' class='' rect=3353,638,81,19
+    ControlType.DataItem id='' name='Q22' class='' rect=3434,638,81,19
+    ControlType.DataItem id='' name='R22' class='' rect=3515,638,81,19
+    ControlType.DataItem id='' name='S22' class='' rect=3596,638,101,19
+    ControlType.DataItem id='' name='T22' class='' rect=3697,638,101,19
+    ControlType.DataItem id='' name='U22' class='' rect=3798,638,101,19
+    ControlType.HeaderItem id='' name='23' class='' rect=1920,657,23,19
+    ControlType.DataItem id='' name='A23' class='' rect=1943,657,30,19
+    ControlType.DataItem id='' name='B23' class='' rect=1973,657,30,19
+    ControlType.DataItem id='' name='C23' class='' rect=2003,657,30,19
+    ControlType.DataItem id='' name='D23' class='' rect=2033,657,81,19
+    ControlType.DataItem id='' name='E23' class='' rect=2114,657,81,19
+    ControlType.DataItem id='' name='F23' class='' rect=2195,657,81,19
+    ControlType.DataItem id='' name='G23' class='' rect=2276,657,101,19
+    ControlType.DataItem id='' name='H23' class='' rect=2377,657,101,19
+    ControlType.DataItem id='' name='I23' class='' rect=2478,657,121,19
+    ControlType.DataItem id='' name='J23' class='' rect=2599,657,151,19
+    ControlType.DataItem id='' name='K23' class='' rect=2750,657,101,19
+    ControlType.DataItem id='' name='L23' class='' rect=2851,657,88,19
+    ControlType.DataItem id='' name='M23' class='' rect=2939,657,229,19
+    ControlType.DataItem id='' name='N23' class='' rect=3168,657,125,19
+    ControlType.DataItem id='' name='O23' class='' rect=3293,657,60,19
+    ControlType.DataItem id='' name='P23' class='' rect=3353,657,81,19
+    ControlType.DataItem id='' name='Q23' class='' rect=3434,657,81,19
+    ControlType.DataItem id='' name='R23' class='' rect=3515,657,81,19
+    ControlType.DataItem id='' name='S23' class='' rect=3596,657,101,19
+    ControlType.DataItem id='' name='T23' class='' rect=3697,657,101,19
+    ControlType.DataItem id='' name='U23' class='' rect=3798,657,101,19
+    ControlType.HeaderItem id='' name='24' class='' rect=1920,676,23,19
+    ControlType.DataItem id='' name='A24' class='' rect=1943,676,30,19
+    ControlType.DataItem id='' name='B24' class='' rect=1973,676,30,19
+    ControlType.DataItem id='' name='C24' class='' rect=2003,676,30,19
+    ControlType.DataItem id='' name='D24' class='' rect=2033,676,81,19
+    ControlType.DataItem id='' name='E24' class='' rect=2114,676,81,19
+    ControlType.DataItem id='' name='F24' class='' rect=2195,676,81,19
+    ControlType.DataItem id='' name='G24' class='' rect=2276,676,101,19
+    ControlType.DataItem id='' name='H24' class='' rect=2377,676,101,19
+    ControlType.DataItem id='' name='I24' class='' rect=2478,676,121,19
+    ControlType.DataItem id='' name='J24' class='' rect=2599,676,151,19
+    ControlType.DataItem id='' name='K24' class='' rect=2750,676,101,19
+    ControlType.DataItem id='' name='L24' class='' rect=2851,676,88,19
+    ControlType.DataItem id='' name='M24' class='' rect=2939,676,229,19
+    ControlType.DataItem id='' name='N24' class='' rect=3168,676,125,19
+    ControlType.DataItem id='' name='O24' class='' rect=3293,676,60,19
+    ControlType.DataItem id='' name='P24' class='' rect=3353,676,81,19
+    ControlType.DataItem id='' name='Q24' class='' rect=3434,676,81,19
+    ControlType.DataItem id='' name='R24' class='' rect=3515,676,81,19
+    ControlType.DataItem id='' name='S24' class='' rect=3596,676,101,19
+    ControlType.DataItem id='' name='T24' class='' rect=3697,676,101,19
+    ControlType.DataItem id='' name='U24' class='' rect=3798,676,101,19
+    ControlType.HeaderItem id='' name='25' class='' rect=1920,695,23,19
+    ControlType.DataItem id='' name='A25' class='' rect=1943,695,30,19
+    ControlType.DataItem id='' name='B25' class='' rect=1973,695,30,19
+    ControlType.DataItem id='' name='C25' class='' rect=2003,695,30,19
+    ControlType.DataItem id='' name='D25' class='' rect=2033,695,81,19
+    ControlType.DataItem id='' name='E25' class='' rect=2114,695,81,19
+    ControlType.DataItem id='' name='F25' class='' rect=2195,695,81,19
+    ControlType.DataItem id='' name='G25' class='' rect=2276,695,101,19
+    ControlType.DataItem id='' name='H25' class='' rect=2377,695,101,19
+    ControlType.DataItem id='' name='I25' class='' rect=2478,695,121,19
+    ControlType.DataItem id='' name='J25' class='' rect=2599,695,151,19
+    ControlType.DataItem id='' name='K25' class='' rect=2750,695,101,19
+    ControlType.DataItem id='' name='L25' class='' rect=2851,695,88,19
+    ControlType.DataItem id='' name='M25' class='' rect=2939,695,229,19
+    ControlType.DataItem id='' name='N25' class='' rect=3168,695,125,19
+    ControlType.DataItem id='' name='O25' class='' rect=3293,695,60,19
+    ControlType.DataItem id='' name='P25' class='' rect=3353,695,81,19
+    ControlType.DataItem id='' name='Q25' class='' rect=3434,695,81,19
+    ControlType.DataItem id='' name='R25' class='' rect=3515,695,81,19
+    ControlType.DataItem id='' name='S25' class='' rect=3596,695,101,19
+    ControlType.DataItem id='' name='T25' class='' rect=3697,695,101,19
+    ControlType.DataItem id='' name='U25' class='' rect=3798,695,101,19
+    ControlType.HeaderItem id='' name='26' class='' rect=1920,714,23,19
+    ControlType.DataItem id='' name='A26' class='' rect=1943,714,30,19
+    ControlType.DataItem id='' name='B26' class='' rect=1973,714,30,19
+    ControlType.DataItem id='' name='C26' class='' rect=2003,714,30,19
+    ControlType.DataItem id='' name='D26' class='' rect=2033,714,81,19
+    ControlType.DataItem id='' name='E26' class='' rect=2114,714,81,19
+    ControlType.DataItem id='' name='F26' class='' rect=2195,714,81,19
+    ControlType.DataItem id='' name='G26' class='' rect=2276,714,101,19
+    ControlType.DataItem id='' name='H26' class='' rect=2377,714,101,19
+    ControlType.DataItem id='' name='I26' class='' rect=2478,714,121,19
+    ControlType.DataItem id='' name='J26' class='' rect=2599,714,151,19
+    ControlType.DataItem id='' name='K26' class='' rect=2750,714,101,19
+    ControlType.DataItem id='' name='L26' class='' rect=2851,714,88,19
+    ControlType.DataItem id='' name='M26' class='' rect=2939,714,229,19
+    ControlType.DataItem id='' name='N26' class='' rect=3168,714,125,19
+    ControlType.DataItem id='' name='O26' class='' rect=3293,714,60,19
+    ControlType.DataItem id='' name='P26' class='' rect=3353,714,81,19
+    ControlType.DataItem id='' name='Q26' class='' rect=3434,714,81,19
+    ControlType.DataItem id='' name='R26' class='' rect=3515,714,81,19
+    ControlType.DataItem id='' name='S26' class='' rect=3596,714,101,19
+    ControlType.DataItem id='' name='T26' class='' rect=3697,714,101,19
+    ControlType.DataItem id='' name='U26' class='' rect=3798,714,101,19
+    ControlType.HeaderItem id='' name='27' class='' rect=1920,733,23,19
+    ControlType.DataItem id='' name='A27' class='' rect=1943,733,30,19
+    ControlType.DataItem id='' name='B27' class='' rect=1973,733,30,19
+    ControlType.DataItem id='' name='C27' class='' rect=2003,733,30,19
+    ControlType.DataItem id='' name='D27' class='' rect=2033,733,81,19
+    ControlType.DataItem id='' name='E27' class='' rect=2114,733,81,19
+    ControlType.DataItem id='' name='F27' class='' rect=2195,733,81,19
+    ControlType.DataItem id='' name='G27' class='' rect=2276,733,101,19
+    ControlType.DataItem id='' name='H27' class='' rect=2377,733,101,19
+    ControlType.DataItem id='' name='I27' class='' rect=2478,733,121,19
+    ControlType.DataItem id='' name='J27' class='' rect=2599,733,151,19
+    ControlType.DataItem id='' name='K27' class='' rect=2750,733,101,19
+    ControlType.DataItem id='' name='L27' class='' rect=2851,733,88,19
+    ControlType.DataItem id='' name='M27' class='' rect=2939,733,229,19
+    ControlType.DataItem id='' name='N27' class='' rect=3168,733,125,19
+    ControlType.DataItem id='' name='O27' class='' rect=3293,733,60,19
+    ControlType.DataItem id='' name='P27' class='' rect=3353,733,81,19
+    ControlType.DataItem id='' name='Q27' class='' rect=3434,733,81,19
+    ControlType.DataItem id='' name='R27' class='' rect=3515,733,81,19
+    ControlType.DataItem id='' name='S27' class='' rect=3596,733,101,19
+    ControlType.DataItem id='' name='T27' class='' rect=3697,733,101,19
+    ControlType.DataItem id='' name='U27' class='' rect=3798,733,101,19
+    ControlType.HeaderItem id='' name='28' class='' rect=1920,752,23,19
+    ControlType.DataItem id='' name='A28' class='' rect=1943,752,30,19
+    ControlType.DataItem id='' name='B28' class='' rect=1973,752,30,19
+    ControlType.DataItem id='' name='C28' class='' rect=2003,752,30,19
+    ControlType.DataItem id='' name='D28' class='' rect=2033,752,81,19
+    ControlType.DataItem id='' name='E28' class='' rect=2114,752,81,19
+    ControlType.DataItem id='' name='F28' class='' rect=2195,752,81,19
+    ControlType.DataItem id='' name='G28' class='' rect=2276,752,101,19
+    ControlType.DataItem id='' name='H28' class='' rect=2377,752,101,19
+    ControlType.DataItem id='' name='I28' class='' rect=2478,752,121,19
+    ControlType.DataItem id='' name='J28' class='' rect=2599,752,151,19
+    ControlType.DataItem id='' name='K28' class='' rect=2750,752,101,19
+    ControlType.DataItem id='' name='L28' class='' rect=2851,752,88,19
+    ControlType.DataItem id='' name='M28' class='' rect=2939,752,229,19
+    ControlType.DataItem id='' name='N28' class='' rect=3168,752,125,19
+    ControlType.DataItem id='' name='O28' class='' rect=3293,752,60,19
+    ControlType.DataItem id='' name='P28' class='' rect=3353,752,81,19
+    ControlType.DataItem id='' name='Q28' class='' rect=3434,752,81,19
+    ControlType.DataItem id='' name='R28' class='' rect=3515,752,81,19
+    ControlType.DataItem id='' name='S28' class='' rect=3596,752,101,19
+    ControlType.DataItem id='' name='T28' class='' rect=3697,752,101,19
+    ControlType.DataItem id='' name='U28' class='' rect=3798,752,101,19
+    ControlType.HeaderItem id='' name='29' class='' rect=1920,771,23,19
+    ControlType.DataItem id='' name='A29' class='' rect=1943,771,30,19
+    ControlType.DataItem id='' name='B29' class='' rect=1973,771,30,19
+    ControlType.DataItem id='' name='C29' class='' rect=2003,771,30,19
+    ControlType.DataItem id='' name='D29' class='' rect=2033,771,81,19
+    ControlType.DataItem id='' name='E29' class='' rect=2114,771,81,19
+    ControlType.DataItem id='' name='F29' class='' rect=2195,771,81,19
+    ControlType.DataItem id='' name='G29' class='' rect=2276,771,101,19
+    ControlType.DataItem id='' name='H29' class='' rect=2377,771,101,19
+    ControlType.DataItem id='' name='I29' class='' rect=2478,771,121,19
+    ControlType.DataItem id='' name='J29' class='' rect=2599,771,151,19
+    ControlType.DataItem id='' name='K29' class='' rect=2750,771,101,19
+    ControlType.DataItem id='' name='L29' class='' rect=2851,771,88,19
+    ControlType.DataItem id='' name='M29' class='' rect=2939,771,229,19
+    ControlType.DataItem id='' name='N29' class='' rect=3168,771,125,19
+    ControlType.DataItem id='' name='O29' class='' rect=3293,771,60,19
+    ControlType.DataItem id='' name='P29' class='' rect=3353,771,81,19
+    ControlType.DataItem id='' name='Q29' class='' rect=3434,771,81,19
+    ControlType.DataItem id='' name='R29' class='' rect=3515,771,81,19
+    ControlType.DataItem id='' name='S29' class='' rect=3596,771,101,19
+    ControlType.DataItem id='' name='T29' class='' rect=3697,771,101,19
+    ControlType.DataItem id='' name='U29' class='' rect=3798,771,101,19
+    ControlType.HeaderItem id='' name='30' class='' rect=1920,790,23,19
+    ControlType.DataItem id='' name='A30' class='' rect=1943,790,30,19
+    ControlType.DataItem id='' name='B30' class='' rect=1973,790,30,19
+    ControlType.DataItem id='' name='C30' class='' rect=2003,790,30,19
+    ControlType.DataItem id='' name='D30' class='' rect=2033,790,81,19
+    ControlType.DataItem id='' name='E30' class='' rect=2114,790,81,19
+    ControlType.DataItem id='' name='F30' class='' rect=2195,790,81,19
+    ControlType.DataItem id='' name='G30' class='' rect=2276,790,101,19
+    ControlType.DataItem id='' name='H30' class='' rect=2377,790,101,19
+    ControlType.DataItem id='' name='I30' class='' rect=2478,790,121,19
+    ControlType.DataItem id='' name='J30' class='' rect=2599,790,151,19
+    ControlType.DataItem id='' name='K30' class='' rect=2750,790,101,19
+    ControlType.DataItem id='' name='L30' class='' rect=2851,790,88,19
+    ControlType.DataItem id='' name='M30' class='' rect=2939,790,229,19
+    ControlType.DataItem id='' name='N30' class='' rect=3168,790,125,19
+    ControlType.DataItem id='' name='O30' class='' rect=3293,790,60,19
+    ControlType.DataItem id='' name='P30' class='' rect=3353,790,81,19
+    ControlType.DataItem id='' name='Q30' class='' rect=3434,790,81,19
+    ControlType.DataItem id='' name='R30' class='' rect=3515,790,81,19
+    ControlType.DataItem id='' name='S30' class='' rect=3596,790,101,19
+    ControlType.DataItem id='' name='T30' class='' rect=3697,790,101,19
+    ControlType.DataItem id='' name='U30' class='' rect=3798,790,101,19
+    ControlType.HeaderItem id='' name='31' class='' rect=1920,809,23,19
+    ControlType.DataItem id='' name='A31' class='' rect=1943,809,30,19
+    ControlType.DataItem id='' name='B31' class='' rect=1973,809,30,19
+    ControlType.DataItem id='' name='C31' class='' rect=2003,809,30,19
+    ControlType.DataItem id='' name='D31' class='' rect=2033,809,81,19
+    ControlType.DataItem id='' name='E31' class='' rect=2114,809,81,19
+    ControlType.DataItem id='' name='F31' class='' rect=2195,809,81,19
+    ControlType.DataItem id='' name='G31' class='' rect=2276,809,101,19
+    ControlType.DataItem id='' name='H31' class='' rect=2377,809,101,19
+    ControlType.DataItem id='' name='I31' class='' rect=2478,809,121,19
+    ControlType.DataItem id='' name='J31' class='' rect=2599,809,151,19
+    ControlType.DataItem id='' name='K31' class='' rect=2750,809,101,19
+    ControlType.DataItem id='' name='L31' class='' rect=2851,809,88,19
+    ControlType.DataItem id='' name='M31' class='' rect=2939,809,229,19
+    ControlType.DataItem id='' name='N31' class='' rect=3168,809,125,19
+    ControlType.DataItem id='' name='O31' class='' rect=3293,809,60,19
+    ControlType.DataItem id='' name='P31' class='' rect=3353,809,81,19
+    ControlType.DataItem id='' name='Q31' class='' rect=3434,809,81,19
+    ControlType.DataItem id='' name='R31' class='' rect=3515,809,81,19
+    ControlType.DataItem id='' name='S31' class='' rect=3596,809,101,19
+    ControlType.DataItem id='' name='T31' class='' rect=3697,809,101,19
+    ControlType.DataItem id='' name='U31' class='' rect=3798,809,101,19
+    ControlType.HeaderItem id='' name='32' class='' rect=1920,828,23,19
+    ControlType.DataItem id='' name='A32' class='' rect=1943,828,30,19
+    ControlType.DataItem id='' name='B32' class='' rect=1973,828,30,19
+    ControlType.DataItem id='' name='C32' class='' rect=2003,828,30,19
+    ControlType.DataItem id='' name='D32' class='' rect=2033,828,81,19
+    ControlType.DataItem id='' name='E32' class='' rect=2114,828,81,19
+    ControlType.DataItem id='' name='F32' class='' rect=2195,828,81,19
+    ControlType.DataItem id='' name='G32' class='' rect=2276,828,101,19
+    ControlType.DataItem id='' name='H32' class='' rect=2377,828,101,19
+    ControlType.DataItem id='' name='I32' class='' rect=2478,828,121,19
+    ControlType.DataItem id='' name='J32' class='' rect=2599,828,151,19
+    ControlType.DataItem id='' name='K32' class='' rect=2750,828,101,19
+    ControlType.DataItem id='' name='L32' class='' rect=2851,828,88,19
+    ControlType.DataItem id='' name='M32' class='' rect=2939,828,229,19
+    ControlType.DataItem id='' name='N32' class='' rect=3168,828,125,19
+    ControlType.DataItem id='' name='O32' class='' rect=3293,828,60,19
+    ControlType.DataItem id='' name='P32' class='' rect=3353,828,81,19
+    ControlType.DataItem id='' name='Q32' class='' rect=3434,828,81,19
+    ControlType.DataItem id='' name='R32' class='' rect=3515,828,81,19
+    ControlType.DataItem id='' name='S32' class='' rect=3596,828,101,19
+    ControlType.DataItem id='' name='T32' class='' rect=3697,828,101,19
+    ControlType.DataItem id='' name='U32' class='' rect=3798,828,101,19
+    ControlType.HeaderItem id='' name='33' class='' rect=1920,847,23,19
+    ControlType.DataItem id='' name='A33' class='' rect=1943,847,30,19
+    ControlType.DataItem id='' name='B33' class='' rect=1973,847,30,19
+    ControlType.DataItem id='' name='C33' class='' rect=2003,847,30,19
+    ControlType.DataItem id='' name='D33' class='' rect=2033,847,81,19
+    ControlType.DataItem id='' name='E33' class='' rect=2114,847,81,19
+    ControlType.DataItem id='' name='F33' class='' rect=2195,847,81,19
+    ControlType.DataItem id='' name='G33' class='' rect=2276,847,101,19
+    ControlType.DataItem id='' name='H33' class='' rect=2377,847,101,19
+    ControlType.DataItem id='' name='I33' class='' rect=2478,847,121,19
+    ControlType.DataItem id='' name='J33' class='' rect=2599,847,151,19
+    ControlType.DataItem id='' name='K33' class='' rect=2750,847,101,19
+    ControlType.DataItem id='' name='L33' class='' rect=2851,847,88,19
+    ControlType.DataItem id='' name='M33' class='' rect=2939,847,229,19
+    ControlType.DataItem id='' name='N33' class='' rect=3168,847,125,19
+    ControlType.DataItem id='' name='O33' class='' rect=3293,847,60,19
+    ControlType.DataItem id='' name='P33' class='' rect=3353,847,81,19
+    ControlType.DataItem id='' name='Q33' class='' rect=3434,847,81,19
+    ControlType.DataItem id='' name='R33' class='' rect=3515,847,81,19
+    ControlType.DataItem id='' name='S33' class='' rect=3596,847,101,19
+    ControlType.DataItem id='' name='T33' class='' rect=3697,847,101,19
+    ControlType.DataItem id='' name='U33' class='' rect=3798,847,101,19
+    ControlType.HeaderItem id='' name='34' class='' rect=1920,866,23,19
+    ControlType.DataItem id='' name='A34' class='' rect=1943,866,30,19
+    ControlType.DataItem id='' name='B34' class='' rect=1973,866,30,19
+    ControlType.DataItem id='' name='C34' class='' rect=2003,866,30,19
+    ControlType.DataItem id='' name='D34' class='' rect=2033,866,81,19
+    ControlType.DataItem id='' name='E34' class='' rect=2114,866,81,19
+    ControlType.DataItem id='' name='F34' class='' rect=2195,866,81,19
+    ControlType.DataItem id='' name='G34' class='' rect=2276,866,101,19
+    ControlType.DataItem id='' name='H34' class='' rect=2377,866,101,19
+    ControlType.DataItem id='' name='I34' class='' rect=2478,866,121,19
+    ControlType.DataItem id='' name='J34' class='' rect=2599,866,151,19
+    ControlType.DataItem id='' name='K34' class='' rect=2750,866,101,19
+    ControlType.DataItem id='' name='L34' class='' rect=2851,866,88,19
+    ControlType.DataItem id='' name='M34' class='' rect=2939,866,229,19
+    ControlType.DataItem id='' name='N34' class='' rect=3168,866,125,19
+    ControlType.DataItem id='' name='O34' class='' rect=3293,866,60,19
+    ControlType.DataItem id='' name='P34' class='' rect=3353,866,81,19
+    ControlType.DataItem id='' name='Q34' class='' rect=3434,866,81,19
+    ControlType.DataItem id='' name='R34' class='' rect=3515,866,81,19
+    ControlType.DataItem id='' name='S34' class='' rect=3596,866,101,19
+    ControlType.DataItem id='' name='T34' class='' rect=3697,866,101,19
+    ControlType.DataItem id='' name='U34' class='' rect=3798,866,101,19
+    ControlType.HeaderItem id='' name='35' class='' rect=1920,885,23,19
+    ControlType.DataItem id='' name='A35' class='' rect=1943,885,30,19
+    ControlType.DataItem id='' name='B35' class='' rect=1973,885,30,19
+    ControlType.DataItem id='' name='C35' class='' rect=2003,885,30,19
+    ControlType.DataItem id='' name='D35' class='' rect=2033,885,81,19
+    ControlType.DataItem id='' name='E35' class='' rect=2114,885,81,19
+    ControlType.DataItem id='' name='F35' class='' rect=2195,885,81,19
+    ControlType.DataItem id='' name='G35' class='' rect=2276,885,101,19
+    ControlType.DataItem id='' name='H35' class='' rect=2377,885,101,19
+    ControlType.DataItem id='' name='I35' class='' rect=2478,885,121,19
+    ControlType.DataItem id='' name='J35' class='' rect=2599,885,151,19
+    ControlType.DataItem id='' name='K35' class='' rect=2750,885,101,19
+    ControlType.DataItem id='' name='L35' class='' rect=2851,885,88,19
+    ControlType.DataItem id='' name='M35' class='' rect=2939,885,229,19
+    ControlType.DataItem id='' name='N35' class='' rect=3168,885,125,19
+    ControlType.DataItem id='' name='O35' class='' rect=3293,885,60,19
+    ControlType.DataItem id='' name='P35' class='' rect=3353,885,81,19
+    ControlType.DataItem id='' name='Q35' class='' rect=3434,885,81,19
+    ControlType.DataItem id='' name='R35' class='' rect=3515,885,81,19
+    ControlType.DataItem id='' name='S35' class='' rect=3596,885,101,19
+    ControlType.DataItem id='' name='T35' class='' rect=3697,885,101,19
+    ControlType.DataItem id='' name='U35' class='' rect=3798,885,101,19
+    ControlType.HeaderItem id='' name='36' class='' rect=1920,904,23,19
+    ControlType.DataItem id='' name='A36' class='' rect=1943,904,30,19
+    ControlType.DataItem id='' name='B36' class='' rect=1973,904,30,19
+    ControlType.DataItem id='' name='C36' class='' rect=2003,904,30,19
+    ControlType.DataItem id='' name='D36' class='' rect=2033,904,81,19
+    ControlType.DataItem id='' name='E36' class='' rect=2114,904,81,19
+    ControlType.DataItem id='' name='F36' class='' rect=2195,904,81,19
+    ControlType.DataItem id='' name='G36' class='' rect=2276,904,101,19
+    ControlType.DataItem id='' name='H36' class='' rect=2377,904,101,19
+    ControlType.DataItem id='' name='I36' class='' rect=2478,904,121,19
+    ControlType.DataItem id='' name='J36' class='' rect=2599,904,151,19
+    ControlType.DataItem id='' name='K36' class='' rect=2750,904,101,19
+    ControlType.DataItem id='' name='L36' class='' rect=2851,904,88,19
+    ControlType.DataItem id='' name='M36' class='' rect=2939,904,229,19
+    ControlType.DataItem id='' name='N36' class='' rect=3168,904,125,19
+    ControlType.DataItem id='' name='O36' class='' rect=3293,904,60,19
+    ControlType.DataItem id='' name='P36' class='' rect=3353,904,81,19
+    ControlType.DataItem id='' name='Q36' class='' rect=3434,904,81,19
+    ControlType.DataItem id='' name='R36' class='' rect=3515,904,81,19
+    ControlType.DataItem id='' name='S36' class='' rect=3596,904,101,19
+    ControlType.DataItem id='' name='T36' class='' rect=3697,904,101,19
+    ControlType.DataItem id='' name='U36' class='' rect=3798,904,101,19
+    ControlType.HeaderItem id='' name='37' class='' rect=1920,923,23,19
+    ControlType.DataItem id='' name='A37' class='' rect=1943,923,30,19
+    ControlType.DataItem id='' name='B37' class='' rect=1973,923,30,19
+    ControlType.DataItem id='' name='C37' class='' rect=2003,923,30,19
+    ControlType.DataItem id='' name='D37' class='' rect=2033,923,81,19
+    ControlType.DataItem id='' name='E37' class='' rect=2114,923,81,19
+    ControlType.DataItem id='' name='F37' class='' rect=2195,923,81,19
+    ControlType.DataItem id='' name='G37' class='' rect=2276,923,101,19
+    ControlType.DataItem id='' name='H37' class='' rect=2377,923,101,19
+    ControlType.DataItem id='' name='I37' class='' rect=2478,923,121,19
+    ControlType.DataItem id='' name='J37' class='' rect=2599,923,151,19
+    ControlType.DataItem id='' name='K37' class='' rect=2750,923,101,19
+    ControlType.DataItem id='' name='L37' class='' rect=2851,923,88,19
+    ControlType.DataItem id='' name='M37' class='' rect=2939,923,229,19
+    ControlType.DataItem id='' name='N37' class='' rect=3168,923,125,19
+    ControlType.DataItem id='' name='O37' class='' rect=3293,923,60,19
+    ControlType.DataItem id='' name='P37' class='' rect=3353,923,81,19
+    ControlType.DataItem id='' name='Q37' class='' rect=3434,923,81,19
+    ControlType.DataItem id='' name='R37' class='' rect=3515,923,81,19
+    ControlType.DataItem id='' name='S37' class='' rect=3596,923,101,19
+    ControlType.DataItem id='' name='T37' class='' rect=3697,923,101,19
+    ControlType.DataItem id='' name='U37' class='' rect=3798,923,101,19
+    ControlType.HeaderItem id='' name='38' class='' rect=1920,942,23,19
+    ControlType.DataItem id='' name='A38' class='' rect=1943,942,30,19
+    ControlType.DataItem id='' name='B38' class='' rect=1973,942,30,19
+    ControlType.DataItem id='' name='C38' class='' rect=2003,942,30,19
+    ControlType.DataItem id='' name='D38' class='' rect=2033,942,81,19
+    ControlType.DataItem id='' name='E38' class='' rect=2114,942,81,19
+    ControlType.DataItem id='' name='F38' class='' rect=2195,942,81,19
+    ControlType.DataItem id='' name='G38' class='' rect=2276,942,101,19
+    ControlType.DataItem id='' name='H38' class='' rect=2377,942,101,19
+    ControlType.DataItem id='' name='I38' class='' rect=2478,942,121,19
+    ControlType.DataItem id='' name='J38' class='' rect=2599,942,151,19
+    ControlType.DataItem id='' name='K38' class='' rect=2750,942,101,19
+    ControlType.DataItem id='' name='L38' class='' rect=2851,942,88,19
+    ControlType.DataItem id='' name='M38' class='' rect=2939,942,229,19
+    ControlType.DataItem id='' name='N38' class='' rect=3168,942,125,19
+    ControlType.DataItem id='' name='O38' class='' rect=3293,942,60,19
+    ControlType.DataItem id='' name='P38' class='' rect=3353,942,81,19
+    ControlType.DataItem id='' name='Q38' class='' rect=3434,942,81,19
+    ControlType.DataItem id='' name='R38' class='' rect=3515,942,81,19
+    ControlType.DataItem id='' name='S38' class='' rect=3596,942,101,19
+    ControlType.DataItem id='' name='T38' class='' rect=3697,942,101,19
+    ControlType.DataItem id='' name='U38' class='' rect=3798,942,101,19
+    ControlType.HeaderItem id='' name='39' class='' rect=1920,961,23,19
+    ControlType.DataItem id='' name='A39' class='' rect=1943,961,30,19
+    ControlType.DataItem id='' name='B39' class='' rect=1973,961,30,19
+    ControlType.DataItem id='' name='C39' class='' rect=2003,961,30,19
+    ControlType.DataItem id='' name='D39' class='' rect=2033,961,81,19
+    ControlType.DataItem id='' name='E39' class='' rect=2114,961,81,19
+    ControlType.DataItem id='' name='F39' class='' rect=2195,961,81,19
+    ControlType.DataItem id='' name='G39' class='' rect=2276,961,101,19
+    ControlType.DataItem id='' name='H39' class='' rect=2377,961,101,19
+    ControlType.DataItem id='' name='I39' class='' rect=2478,961,121,19
+    ControlType.DataItem id='' name='J39' class='' rect=2599,961,151,19
+    ControlType.DataItem id='' name='K39' class='' rect=2750,961,101,19
+    ControlType.DataItem id='' name='L39' class='' rect=2851,961,88,19
+    ControlType.DataItem id='' name='M39' class='' rect=2939,961,229,19
+    ControlType.DataItem id='' name='N39' class='' rect=3168,961,125,19
+    ControlType.DataItem id='' name='O39' class='' rect=3293,961,60,19
+    ControlType.DataItem id='' name='P39' class='' rect=3353,961,81,19
+    ControlType.DataItem id='' name='Q39' class='' rect=3434,961,81,19
+    ControlType.DataItem id='' name='R39' class='' rect=3515,961,81,19
+    ControlType.DataItem id='' name='S39' class='' rect=3596,961,101,19
+    ControlType.DataItem id='' name='T39' class='' rect=3697,961,101,19
+    ControlType.DataItem id='' name='U39' class='' rect=3798,961,101,19
+    ControlType.HeaderItem id='' name='40' class='' rect=1920,980,23,19
+    ControlType.DataItem id='' name='A40' class='' rect=1943,980,30,19
+    ControlType.DataItem id='' name='B40' class='' rect=1973,980,30,19
+    ControlType.DataItem id='' name='C40' class='' rect=2003,980,30,19
+    ControlType.DataItem id='' name='D40' class='' rect=2033,980,81,19
+    ControlType.DataItem id='' name='E40' class='' rect=2114,980,81,19
+    ControlType.DataItem id='' name='F40' class='' rect=2195,980,81,19
+    ControlType.DataItem id='' name='G40' class='' rect=2276,980,101,19
+    ControlType.DataItem id='' name='H40' class='' rect=2377,980,101,19
+    ControlType.DataItem id='' name='I40' class='' rect=2478,980,121,19
+    ControlType.DataItem id='' name='J40' class='' rect=2599,980,151,19
+    ControlType.DataItem id='' name='K40' class='' rect=2750,980,101,19
+    ControlType.DataItem id='' name='L40' class='' rect=2851,980,88,19
+    ControlType.DataItem id='' name='M40' class='' rect=2939,980,229,19
+    ControlType.DataItem id='' name='N40' class='' rect=3168,980,125,19
+    ControlType.DataItem id='' name='O40' class='' rect=3293,980,60,19
+    ControlType.DataItem id='' name='P40' class='' rect=3353,980,81,19
+    ControlType.DataItem id='' name='Q40' class='' rect=3434,980,81,19
+    ControlType.DataItem id='' name='R40' class='' rect=3515,980,81,19
+    ControlType.DataItem id='' name='S40' class='' rect=3596,980,101,19
+    ControlType.DataItem id='' name='T40' class='' rect=3697,980,101,19
+    ControlType.DataItem id='' name='U40' class='' rect=3798,980,101,19
+    ControlType.TabItem id='SheetTab' name='시트 탭 Sheet1' class='' rect=2020,982,66,28
+내보내기 메뉴 방법: Popup-하단기준 / 후속 창: Excel 'Excel_20261222124425 - Excel'
+기준(클릭 전) 통합문서 1개: 기구물진행현황.xlsx PCB 현황배포 - 261217.xlsx 기구,커넥터 담당 업체 연락처.xlsx UNI650A_PGB_Board(U650A_PGB_100_100)_BOM_R4_20261211.xlsx
+무시: '기구물진행현황.xlsx' (이름이 Excel_14자리숫자 형식이 아님)
+무시: 'PCB 현황배포 - 261217.xlsx' (이름이 Excel_14자리숫자 형식이 아님)
+무시: '기구,커넥터 담당 업체 연락처.xlsx' (이름이 Excel_14자리숫자 형식이 아님)
+무시: 'UNI650A_PGB_Board(U650A_PGB_100_100)_BOM_R4_20261211.xlsx' (이름이 Excel_14자리숫자 형식이 아님)
+후보: Excel_20261222124425.xlsx
+통합문서 'Excel_20261222124425.xlsx'을(를) 저장합니다: C:\Users\hslee\Desktop\Ai work folder\erp 입고현황\input\lunch_20261222_124408\01\Excel_20261222124425.xlsx
+저장 완료. 이 통합문서만 닫습니다(변경 저장 안 함, 다른 통합문서는 그대로)
+엑셀 통합문서를 저장하고 닫았습니다: C:\Users\hslee\Desktop\Ai work folder\erp 입고현황\input\lunch_20261222_124408\01\Excel_20261222124425.xlsx (123162 bytes)
